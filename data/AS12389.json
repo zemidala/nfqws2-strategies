@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-11-28T01:05:13Z",
+ "updated": "2026-11-28T23:05:27Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -12,6 +12,10 @@
     "--lua-desync=hostfakesplit:host=www.google.com:tcp_ts=-600000:tcp_ts_up"
    ],
    "targets": [
+    {
+     "host": "discord.media",
+     "asn": 13335
+    },
     {
      "host": "www.linkedin.com",
      "asn": 13335
@@ -144,6 +148,10 @@
    ],
    "targets": [
     {
+     "host": "discord.media",
+     "asn": 13335
+    },
+    {
      "host": "x.com",
      "asn": 13335
     },
@@ -238,6 +246,10 @@
     "--lua-desync=hostfakesplit:host=mail.ru:tcp_ts=-600000:tcp_ts_up"
    ],
    "targets": [
+    {
+     "host": "discord.media",
+     "asn": 13335
+    },
     {
      "host": "x.com",
      "asn": 13335

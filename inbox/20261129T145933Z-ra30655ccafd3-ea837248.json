@@ -1,1 +1,0 @@
-{"t":"2026-11-29T14:59:33Z","who":"ra30655ccafd3","ip":"53610910ce0c","name":"","items":[{"kind":"share","asn":12714,"provider":"MEGAFON-AS PJSC MegaFon","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tcp_ts=-1000:tls_mod=rnd,dupsid,padencap"],"net":15169,"host":"","nfqws2":"1.3.4","ui":"1.37.0"}]}

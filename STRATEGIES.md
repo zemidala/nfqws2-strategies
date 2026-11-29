@@ -1,8 +1,8 @@
 # Strategies by provider / Стратегии по провайдерам
 
-Strategies: 31 · providers: 15 · updated 2026-11-29 10:37 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
+Strategies: 32 · providers: 16 · updated 2026-11-29 12:56 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
 
-Стратегий: 31, провайдеров: 15, обновлено 2026-11-29 10:37 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
+Стратегий: 32, провайдеров: 16, обновлено 2026-11-29 12:56 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
 
 | AS | Provider / Провайдер | Strategies / Стратегий | Confirmed / Подтверждений | Updated / Обновлено |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Strategies: 31 · providers: 15 · updated 2026-11-29 10:37 UTC. Find your provi
 | [AS51973](providers/AS51973.md) | KOLT-AS Koltushsky Internet Ltd | 3 | 3 | 2026-11-01 |
 | [AS13335](providers/AS13335.md) | CLOUDFLARENET - Cloudflare, Inc. | 1 | 3 | 2026-11-23 |
 | [AS51570](providers/AS51570.md) | SPB-AS JSC | 1 | 3 | 2026-11-17 |
+| [AS12714](providers/AS12714.md) | MEGAFON-AS PJSC MegaFon | 1 | 2 | 2026-11-29 |
 | [AS60095](providers/AS60095.md) | NN-AS JSC | 1 | 2 | 2026-11-12 |
 | [AS31370](providers/AS31370.md) | MOSLINE-AS OOO | 1 | 1 | 2026-10-29 |
 | [AS39927](providers/AS39927.md) | Elight-AS E-Light-Telecom Ltd. | 1 | 1 | 2026-10-23 |

@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-11-29T10:37:06Z",
- "total": 31,
+ "updated": "2026-11-29T12:56:45Z",
+ "total": 32,
  "providers": [
   {
    "asn": 12389,
@@ -79,6 +79,13 @@
    "count": 1,
    "reports": 3,
    "updated": "2026-11-17T01:05:16Z"
+  },
+  {
+   "asn": 12714,
+   "provider": "MEGAFON-AS PJSC MegaFon",
+   "count": 1,
+   "reports": 2,
+   "updated": "2026-11-29T12:56:45Z"
   },
   {
    "asn": 60095,

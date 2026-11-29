@@ -1,0 +1,1 @@
+{"t":"2026-11-29T10:36:57Z","who":"r82aea55bef6c","ip":"4445b28c9f87","name":"MCRN","items":[{"kind":"share","asn":41786,"provider":"ERTH-YOLA-AS JSC ","proto":"tls","steps":["--lua-desync=multisplit:pos=1,midsld:seqovl=568:seqovl_pattern=0x000100002112a442766f6963652d636865636b21"],"net":13335,"host":"x.com","nfqws2":"1.3.4","ui":"1.37.0"}]}

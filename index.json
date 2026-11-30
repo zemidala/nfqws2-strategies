@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T21:52:10Z",
+ "updated": "2026-11-30T01:05:12Z",
  "total": 32,
  "providers": [
   {
@@ -8,14 +8,14 @@
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
    "reports": 51,
-   "updated": "2026-11-29T01:05:12Z"
+   "updated": "2026-11-30T01:05:12Z"
   },
   {
    "asn": 8359,
    "provider": "MTS MTS PJSC",
    "count": 5,
    "reports": 24,
-   "updated": "2026-11-29T01:05:12Z"
+   "updated": "2026-11-30T01:05:12Z"
   },
   {
    "asn": 8402,

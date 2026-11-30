@@ -1,0 +1,1 @@
+{"t":"2026-11-30T16:32:49Z","who":"rb16ea424b3a3","ip":"313c21294adf","name":"ZELENODOLSK-BEELINE","items":[{"kind":"share","asn":29125,"provider":"TATINT-AS PJSC ","proto":"tls","steps":["--lua-desync=multisplit:blob=fake_default_tls:ip_ttl=10:pos=2:nodrop","--lua-desync=multisplit:pos=1,midsld,1220"],"net":13335,"host":"x.com","nfqws2":"1.4.1","ui":"1.37.0"}]}

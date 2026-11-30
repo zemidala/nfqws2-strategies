@@ -1,14 +1,14 @@
 {
  "version": 2,
- "updated": "2026-11-30T01:05:33Z",
+ "updated": "2026-11-30T14:24:51Z",
  "total": 32,
  "providers": [
   {
    "asn": 12389,
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
-   "reports": 51,
-   "updated": "2026-11-30T01:05:12Z"
+   "reports": 52,
+   "updated": "2026-11-30T14:24:51Z"
   },
   {
    "asn": 8359,

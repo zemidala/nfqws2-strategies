@@ -1,1 +1,0 @@
-{"t":"2026-12-01T21:30:43Z","who":"r4322f09f8ea1","ip":"22a343758c75","name":"qiwich","items":[{"kind":"share","asn":12714,"provider":"MEGAFON-AS PJSC MegaFon","proto":"tls","steps":["--lua-desync=hostfakesplit:host=2gis.ru:ip_id=seq:disorder_after:tcp_md5:badsum:nofake2:repeats=2"],"net":13335,"host":"","nfqws2":"1.4.1","ui":"1.39.0"}]}

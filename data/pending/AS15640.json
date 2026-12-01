@@ -1,0 +1,34 @@
+{
+ "asn": 15640,
+ "provider": "",
+ "updated": "2026-12-01T17:55:44Z",
+ "items": [
+  {
+   "id": "9fe581bf54d5",
+   "asn": 15640,
+   "provider": "FPIC-AS MTS PJSC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=fake_default_tls:tls_mod=rnd,dupsid,sni=ozon.ru:tcp_md5",
+    "--lua-desync=multisplit:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "rutracker.org",
+     "asn": 13335
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r692542882b7a"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-01",
+   "last": "2026-12-01",
+   "nfqws2": "1.4.1",
+   "by": "r692542882b7a"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"t":"2026-12-01T09:06:55Z","who":"rd9e517740f6d","ip":"e95cbc7b2c05","name":"","items":[{"kind":"share","asn":196705,"provider":"Ardinvest Ardinvest LTD","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tcp_flags_set=SYN:tls_mod=rnd,dupsid,padencap"],"net":15169,"host":"googlevideo.com","nfqws2":"1.4.1","ui":"1.38.0"}]}

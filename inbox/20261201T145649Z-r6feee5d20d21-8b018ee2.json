@@ -1,1 +1,0 @@
-{"t":"2026-12-01T14:56:49Z","who":"r6feee5d20d21","ip":"af6595ff24db","name":"KainXVIII","items":[{"kind":"share","asn":51819,"provider":"YAR-AS JSC","proto":"tls","steps":["--lua-desync=multisplit:pos=1,midsld:seqovl=568:seqovl_pattern=0x000100002112a442766f6963652d636865636b21"],"net":13335,"host":"","nfqws2":"1.4.1","ui":"1.38.0"}]}

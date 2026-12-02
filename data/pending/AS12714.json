@@ -1,7 +1,7 @@
 {
  "asn": 12714,
  "provider": "",
- "updated": "2026-12-01T21:30:56Z",
+ "updated": "2026-12-02T08:25:49Z",
  "items": [
   {
    "id": "b69c38afaea8",
@@ -265,6 +265,32 @@
    "nfqws2": "1.4.1",
    "by": "r4322f09f8ea1",
    "author": "qiwich"
+  },
+  {
+   "id": "ce29c83a6f30",
+   "asn": 12714,
+   "provider": "MEGAFON-AS PJSC MegaFon",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=multidisorder:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rdc58958c0ebb"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "nfqws2": "1.4.2",
+   "by": "rdc58958c0ebb"
   }
  ]
 }

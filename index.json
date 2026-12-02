@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-02T18:19:43Z",
+ "updated": "2026-12-02T19:14:10Z",
  "total": 32,
  "providers": [
   {
@@ -14,8 +14,8 @@
    "asn": 8359,
    "provider": "MTS MTS PJSC",
    "count": 5,
-   "reports": 25,
-   "updated": "2026-12-02T01:05:34Z"
+   "reports": 30,
+   "updated": "2026-12-02T19:14:10Z"
   },
   {
    "asn": 8402,

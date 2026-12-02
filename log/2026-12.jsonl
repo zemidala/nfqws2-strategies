@@ -25,3 +25,14 @@
 {"asn": 51819, "id": "6744ca040793", "ip": "af6595ff24db", "kind": "share", "result": "pending", "t": "2026-12-01T14:56:49Z", "who": "r6feee5d20d21"}
 {"asn": 15640, "id": "9fe581bf54d5", "ip": "6f9ae3d9d5b4", "kind": "share", "result": "pending", "t": "2026-12-01T17:55:32Z", "who": "r692542882b7a"}
 {"asn": 12714, "id": "aadf8d90a699", "ip": "22a343758c75", "kind": "share", "result": "pending", "t": "2026-12-01T21:30:43Z", "who": "r4322f09f8ea1"}
+{"asn": 60840, "id": "547dfd7d52f4", "ip": "820d468240f8", "kind": "works", "result": "confirmed", "t": "2026-12-02T01:05:03Z", "who": "rd7f145da4f8b"}
+{"asn": 60840, "id": "e4f032ac33d2", "ip": "820d468240f8", "kind": "works", "result": "confirmed", "t": "2026-12-02T01:05:03Z", "who": "rd7f145da4f8b"}
+{"asn": 13335, "id": "1ec08f6ef05d", "ip": "2cb48dbe225c", "kind": "works", "result": "confirmed", "t": "2026-12-02T01:05:05Z", "who": "r2fee48da6686"}
+{"asn": 13335, "id": "1ec08f6ef05d", "ip": "2cb48dbe225c", "kind": "works", "result": "same", "t": "2026-12-02T01:05:05Z", "who": "r2fee48da6686"}
+{"asn": 12714, "id": "0de546b5314e", "ip": "403a29f6dfde", "kind": "works", "result": "confirmed", "t": "2026-12-02T01:05:08Z", "who": "rf78817cb616a"}
+{"asn": 12714, "id": "0de546b5314e", "ip": "403a29f6dfde", "kind": "works", "result": "same", "t": "2026-12-02T01:05:08Z", "who": "rf78817cb616a"}
+{"asn": 8359, "id": "cf88516fcd18", "ip": "5706f3c0ab17", "kind": "works", "result": "confirmed", "t": "2026-12-02T01:05:10Z", "who": "re29ce2e9c114"}
+{"asn": 8359, "id": "cf88516fcd18", "ip": "5706f3c0ab17", "kind": "works", "result": "same", "t": "2026-12-02T01:05:10Z", "who": "re29ce2e9c114"}
+{"asn": 8359, "id": "0bb73442bbfa", "ip": "5706f3c0ab17", "kind": "works", "result": "confirmed", "t": "2026-12-02T01:05:10Z", "who": "re29ce2e9c114"}
+{"asn": 12389, "id": "7f89114d1bd0", "ip": "abe0f632bc81", "kind": "works", "result": "confirmed", "t": "2026-12-02T01:05:12Z", "who": "rdf471793fd72"}
+{"asn": 12389, "id": "7f89114d1bd0", "ip": "abe0f632bc81", "kind": "works", "result": "same", "t": "2026-12-02T01:05:12Z", "who": "rdf471793fd72"}

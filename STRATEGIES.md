@@ -14,8 +14,8 @@ Strategies: 32 · providers: 16 · updated 2026-12-02 01:05 UTC. Find your provi
 | [AS60840](providers/AS60840.md) | TELECOMSERVICEVRN OJSC Telecom-Service | 2 | 7 | 2026-12-02 |
 | [AS25513](providers/AS25513.md) | ASN-MGTS-USPD PJSC Moscow city telephone network | 2 | 6 | 2026-11-28 |
 | [AS35816](providers/AS35816.md) | SEVSTAR Lancom Ltd. | 1 | 5 | 2026-11-23 |
+| [AS12714](providers/AS12714.md) | MEGAFON-AS PJSC MegaFon | 1 | 4 | 2026-12-02 |
 | [AS51973](providers/AS51973.md) | KOLT-AS Koltushsky Internet Ltd | 3 | 3 | 2026-11-01 |
-| [AS12714](providers/AS12714.md) | MEGAFON-AS PJSC MegaFon | 1 | 3 | 2026-12-02 |
 | [AS13335](providers/AS13335.md) | CLOUDFLARENET - Cloudflare, Inc. | 1 | 3 | 2026-12-02 |
 | [AS51570](providers/AS51570.md) | SPB-AS JSC | 1 | 3 | 2026-11-17 |
 | [AS60095](providers/AS60095.md) | NN-AS JSC | 1 | 2 | 2026-11-12 |

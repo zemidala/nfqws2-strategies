@@ -1,7 +1,7 @@
 {
  "asn": 12714,
  "provider": "MEGAFON-AS PJSC MegaFon",
- "updated": "2026-12-02T01:05:14Z",
+ "updated": "2026-12-02T01:05:49Z",
  "items": [
   {
    "id": "0de546b5314e",
@@ -13,6 +13,10 @@
    ],
    "targets": [
     {
+     "host": "youtube.com",
+     "asn": 15169
+    },
+    {
      "host": "instagram.com"
     },
     {
@@ -22,18 +26,19 @@
      "asn": 20473
     }
    ],
-   "reports": 3,
+   "reports": 4,
    "users": [
     "r4322f09f8ea1",
     "ra30655ccafd3",
-    "rf78817cb616a"
+    "rf78817cb616a",
+    "rc45f70cc4467"
    ],
    "fails": 0,
    "fail_users": [],
    "issues": [],
    "first": "2026-11-28",
    "last": "2026-12-02",
-   "nfqws2": "1.4.1",
+   "nfqws2": "1.4.2",
    "by": "r4322f09f8ea1"
   }
  ]

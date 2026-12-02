@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-02T08:25:49Z",
+ "updated": "2026-12-02T14:49:35Z",
  "total": 32,
  "providers": [
   {
@@ -64,7 +64,7 @@
    "provider": "MEGAFON-AS PJSC MegaFon",
    "count": 1,
    "reports": 4,
-   "updated": "2026-12-02T01:05:49Z"
+   "updated": "2026-12-02T14:49:35Z"
   },
   {
    "asn": 51973,

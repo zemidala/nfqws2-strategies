@@ -1,1 +1,0 @@
-{"t":"2026-12-02T21:13:26Z","who":"rde86433a33d5","ip":"6c23fd33d0ac","name":"","items":[{"kind":"share","asn":51604,"provider":"EKAT-AS JSC ","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":15169,"host":"","nfqws2":"1.4.3","ui":"1.39.1"}]}

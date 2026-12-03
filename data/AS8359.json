@@ -1,7 +1,7 @@
 {
  "asn": 8359,
  "provider": "MTS MTS PJSC",
- "updated": "2026-12-03T01:05:33Z",
+ "updated": "2026-12-03T14:36:27Z",
  "items": [
   {
    "id": "cf88516fcd18",
@@ -12,6 +12,12 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "asn": 199524
+    },
+    {
+     "asn": 9009
+    },
     {
      "asn": 15169
     },
@@ -61,7 +67,7 @@
    ],
    "first": "2026-11-12",
    "last": "2026-12-03",
-   "nfqws2": "1.4.2",
+   "nfqws2": "1.4.4",
    "by": "a889e76d30ce"
   },
   {

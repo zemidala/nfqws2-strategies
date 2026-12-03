@@ -1,1 +1,0 @@
-{"t":"2026-12-03T01:05:04Z","who":"rf78817cb616a","ip":"403a29f6dfde","name":"mmalek97","items":[{"kind":"works","asn":12714,"provider":"MEGAFON-AS PJSC MegaFon","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":null,"host":"instagram.com","nfqws2":"1.4.1","ui":"1.38.0"}]}

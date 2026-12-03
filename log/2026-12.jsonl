@@ -112,3 +112,5 @@
 {"asn": 8402, "id": "0adf38777f40", "ip": "d3b6d24019b9", "kind": "works", "result": "confirmed", "t": "2026-12-03T01:06:23Z", "who": "r9afeee2fad98"}
 {"asn": 8402, "id": "0adf38777f40", "ip": "d3b6d24019b9", "kind": "works", "result": "same", "t": "2026-12-03T01:06:23Z", "who": "r9afeee2fad98"}
 {"asn": 8402, "id": "0adf38777f40", "ip": "d3b6d24019b9", "kind": "works", "result": "same", "t": "2026-12-03T01:06:23Z", "who": "r9afeee2fad98"}
+{"asn": 12389, "id": "49d741e9692c", "ip": "32b898bb18ab", "kind": "works", "result": "confirmed", "t": "2026-12-03T01:07:14Z", "who": "r2c10a32723ca"}
+{"asn": 12389, "id": "7f89114d1bd0", "ip": "32b898bb18ab", "kind": "works", "result": "confirmed", "t": "2026-12-03T01:07:14Z", "who": "r2c10a32723ca"}

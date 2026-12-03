@@ -1,0 +1,1 @@
+{"t":"2026-12-03T20:19:51Z","who":"r959e2a687163","ip":"fd3cfaceec2d","name":"NNov","items":[{"kind":"share","asn":8580,"provider":"SANDY MTS PJSC","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tls_mod=rnd,dupsid,sni=ya.ru:repeats=4:tcp_ts=-600000:tcp_ts_up","--lua-desync=multisplit:pos=1,midsld"],"net":15169,"host":"","nfqws2":"1.4.3","ui":"1.39.1"}]}

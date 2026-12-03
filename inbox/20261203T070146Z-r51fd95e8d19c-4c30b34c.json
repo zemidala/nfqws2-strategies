@@ -1,0 +1,1 @@
+{"t":"2026-12-03T07:01:46Z","who":"r51fd95e8d19c","ip":"8973a5374f2d","name":"","items":[{"kind":"share","asn":24955,"provider":"UBN-AS JSC ","proto":"tls","steps":["--lua-desync=hostfakesplit:midhost=midsld:tcp_ack=-66000:tcp_ts_up"],"net":13335,"host":"rutracker.org","nfqws2":"1.4.3","ui":"1.39.1"}]}

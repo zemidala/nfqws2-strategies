@@ -1,0 +1,1 @@
+{"t":"2026-12-03T14:37:46Z","who":"r1ac2e5830b27","ip":"ad5e247658ea","name":"walkman2021","items":[{"kind":"share","asn":8359,"provider":"MTS MTS PJSC","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":213230,"host":"","nfqws2":"1.4.4","ui":"1.39.1"}]}

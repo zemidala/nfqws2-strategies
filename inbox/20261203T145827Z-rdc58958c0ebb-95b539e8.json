@@ -1,0 +1,1 @@
+{"t":"2026-12-03T14:58:27Z","who":"rdc58958c0ebb","ip":"43c135373c41","name":"","items":[{"kind":"share","asn":12714,"provider":"MEGAFON-AS PJSC MegaFon","proto":"tls","steps":["--lua-desync=multisplit:pos=1,midsld:seqovl=568:seqovl_pattern=0x000100002112a442766f6963652d636865636b21"],"net":15169,"host":"youtube.com","nfqws2":"1.4.4","ui":"1.39.1"}]}

@@ -1,1 +1,0 @@
-{"t":"2026-12-03T03:23:16Z","who":"r0e3be5f78aed","ip":"97fdce526fec","name":"Anch665","items":[{"kind":"works","asn":12389,"provider":"ROSTELECOM-AS PJSC Rostelecom","proto":"tls","steps":["--lua-desync=hostfakesplit:host=www.google.com:tcp_ts=-600000:tcp_ts_up"],"net":13335,"host":"","nfqws2":"1.4.3","ui":"1.39.1"}]}

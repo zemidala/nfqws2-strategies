@@ -1,7 +1,7 @@
 {
  "asn": 12714,
  "provider": "MEGAFON-AS PJSC MegaFon",
- "updated": "2026-12-03T01:05:14Z",
+ "updated": "2026-12-03T01:05:33Z",
  "items": [
   {
    "id": "0de546b5314e",
@@ -26,12 +26,13 @@
      "asn": 20473
     }
    ],
-   "reports": 4,
+   "reports": 5,
    "users": [
     "r4322f09f8ea1",
     "ra30655ccafd3",
     "rf78817cb616a",
-    "rc45f70cc4467"
+    "rc45f70cc4467",
+    "r43d4f822acee"
    ],
    "fails": 0,
    "fail_users": [],

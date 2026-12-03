@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-02T23:05:34Z",
+ "updated": "2026-12-03T01:05:14Z",
  "total": 32,
  "providers": [
   {
@@ -15,14 +15,14 @@
    "provider": "MTS MTS PJSC",
    "count": 5,
    "reports": 30,
-   "updated": "2026-12-02T19:14:10Z"
+   "updated": "2026-12-03T01:05:14Z"
   },
   {
    "asn": 8402,
    "provider": "CORBINA-AS PJSC",
    "count": 2,
-   "reports": 18,
-   "updated": "2026-11-28T01:06:10Z"
+   "reports": 20,
+   "updated": "2026-12-03T01:05:14Z"
   },
   {
    "asn": 16345,
@@ -64,7 +64,7 @@
    "provider": "MEGAFON-AS PJSC MegaFon",
    "count": 1,
    "reports": 4,
-   "updated": "2026-12-02T14:49:35Z"
+   "updated": "2026-12-03T01:05:14Z"
   },
   {
    "asn": 51973,

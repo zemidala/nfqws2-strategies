@@ -1,0 +1,1 @@
+{"t":"2026-12-04T07:27:23Z","who":"rd9d9c2a49e94","ip":"7563ed1d0cd9","name":"Sandman","items":[{"kind":"fails","asn":8402,"provider":"CORBINA-AS PJSC ","proto":"tls","steps":["--lua-desync=multidisorder:pos=1,sniext+1,host+1,midsld-2,midsld,midsld+2,endhost-1"],"net":15169,"host":"r3---sn-tn.googlevideo.com","nfqws2":"1.4.4","ui":"1.39.1"}]}

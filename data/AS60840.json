@@ -1,7 +1,7 @@
 {
  "asn": 60840,
  "provider": "TELECOMSERVICEVRN OJSC Telecom-Service",
- "updated": "2026-12-02T01:05:14Z",
+ "updated": "2026-12-04T01:15:14Z",
  "items": [
   {
    "id": "547dfd7d52f4",
@@ -12,6 +12,10 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "host": "discord.com",
+     "asn": 13335
+    },
     {
      "host": "www.youtube.com",
      "asn": 15169
@@ -68,8 +72,8 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-03",
-   "last": "2026-12-02",
-   "nfqws2": "1.4.1",
+   "last": "2026-12-04",
+   "nfqws2": "1.4.4",
    "by": "rcd0d9899ad7d"
   },
   {
@@ -83,21 +87,26 @@
    ],
    "targets": [
     {
+     "host": "discord.com",
+     "asn": 13335
+    },
+    {
      "host": "rutracker.org",
      "asn": 13335
     }
    ],
-   "reports": 2,
+   "reports": 3,
    "users": [
     "2608ed9ddddc",
-    "rd7f145da4f8b"
+    "rd7f145da4f8b",
+    "rf691630e4ec9"
    ],
    "issues": [
     1
    ],
    "first": "2026-10-07",
-   "last": "2026-12-02",
-   "nfqws2": "1.4.1",
+   "last": "2026-12-04",
+   "nfqws2": "1.4.4",
    "fails": 0,
    "fail_users": []
   }

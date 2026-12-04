@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-03T03:23:26Z",
+ "updated": "2026-12-04T01:15:14Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -139,9 +139,84 @@
     2
    ],
    "first": "2026-10-07",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nfqws2": "1.4.3",
    "last_fail": "2026-11-26"
+  },
+  {
+   "id": "629237a97c07",
+   "asn": 12389,
+   "provider": "ROSTELECOM-AS PJSC Rostelecom",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=tls_sochi:repeats=5:tcp_ts=-600000:tcp_ts_up",
+    "--lua-desync=fake:blob=stun2_fake:repeats=5:tcp_ts=-600000:tcp_ts_up",
+    "--lua-desync=hostfakesplit:host=mail.ru:tcp_ts=-600000:tcp_ts_up"
+   ],
+   "targets": [
+    {
+     "asn": 13335
+    },
+    {
+     "asn": 15169
+    },
+    {
+     "host": "discord.media",
+     "asn": 13335
+    },
+    {
+     "host": "x.com",
+     "asn": 13335
+    },
+    {
+     "asn": 16276
+    },
+    {
+     "asn": 49981
+    },
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    },
+    {
+     "host": "googlevideo.com",
+     "asn": 15169
+    },
+    {
+     "asn": 36459
+    },
+    {
+     "host": "rutracker.org",
+     "asn": 13335
+    }
+   ],
+   "reports": 11,
+   "users": [
+    "cbf1a33d3e93",
+    "r40e35284a92d",
+    "r2c10a32723ca",
+    "r87cd3ac6e4b5",
+    "r97d93db94706",
+    "r0c18b64605cc",
+    "rbd94d8cd43d1",
+    "rfcd31f6d6d89",
+    "r4ccef01c49f1",
+    "r796665d4599a",
+    "r0e3be5f78aed"
+   ],
+   "fails": 3,
+   "fail_users": [
+    "r73db6ab56748",
+    "r69b2ecc0d9c2",
+    "r29936511db28"
+   ],
+   "issues": [
+    3
+   ],
+   "first": "2026-10-07",
+   "last": "2026-12-04",
+   "nfqws2": "1.4.3",
+   "last_fail": "2026-11-30"
   },
   {
    "id": "33caed1df205",
@@ -246,79 +321,8 @@
     5
    ],
    "first": "2026-10-08",
-   "last": "2026-12-03",
-   "nfqws2": "1.4.3",
-   "last_fail": "2026-11-30"
-  },
-  {
-   "id": "629237a97c07",
-   "asn": 12389,
-   "provider": "ROSTELECOM-AS PJSC Rostelecom",
-   "proto": "tls",
-   "steps": [
-    "--lua-desync=fake:blob=tls_sochi:repeats=5:tcp_ts=-600000:tcp_ts_up",
-    "--lua-desync=fake:blob=stun2_fake:repeats=5:tcp_ts=-600000:tcp_ts_up",
-    "--lua-desync=hostfakesplit:host=mail.ru:tcp_ts=-600000:tcp_ts_up"
-   ],
-   "targets": [
-    {
-     "asn": 15169
-    },
-    {
-     "host": "discord.media",
-     "asn": 13335
-    },
-    {
-     "host": "x.com",
-     "asn": 13335
-    },
-    {
-     "asn": 16276
-    },
-    {
-     "asn": 49981
-    },
-    {
-     "host": "youtube.com",
-     "asn": 15169
-    },
-    {
-     "host": "googlevideo.com",
-     "asn": 15169
-    },
-    {
-     "asn": 36459
-    },
-    {
-     "host": "rutracker.org",
-     "asn": 13335
-    }
-   ],
-   "reports": 10,
-   "users": [
-    "cbf1a33d3e93",
-    "r40e35284a92d",
-    "r2c10a32723ca",
-    "r87cd3ac6e4b5",
-    "r97d93db94706",
-    "r0c18b64605cc",
-    "rbd94d8cd43d1",
-    "rfcd31f6d6d89",
-    "r4ccef01c49f1",
-    "r796665d4599a"
-   ],
-   "fails": 3,
-   "fail_users": [
-    "r73db6ab56748",
-    "r69b2ecc0d9c2",
-    "r29936511db28"
-   ],
-   "issues": [
-    3
-   ],
-   "first": "2026-10-07",
-   "last": "2026-12-03",
-   "nfqws2": "1.4.3",
+   "last": "2026-12-04",
+   "nfqws2": "1.4.4",
    "last_fail": "2026-11-30"
   },
   {
@@ -330,6 +334,9 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "asn": 13335
+    },
     {
      "host": "instagram.com",
      "asn": 32934
@@ -364,7 +371,7 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-19",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nfqws2": "1.4.3",
    "by": "r0c18b64605cc",
    "author": "Ammatias"

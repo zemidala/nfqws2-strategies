@@ -1,7 +1,7 @@
 {
  "asn": 8402,
  "provider": "CORBINA-AS PJSC",
- "updated": "2026-12-04T01:15:14Z",
+ "updated": "2026-12-04T04:05:35Z",
  "items": [
   {
    "id": "0adf38777f40",
@@ -12,6 +12,10 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "host": "instagram.com",
+     "asn": 32934
+    },
     {
      "asn": 32934
     },
@@ -74,7 +78,7 @@
    ],
    "first": "2026-10-25",
    "last": "2026-12-04",
-   "nfqws2": "1.3.3"
+   "nfqws2": "1.4.4"
   },
   {
    "id": "564b5223a232",
@@ -85,6 +89,10 @@
     "--lua-desync=multidisorder:pos=1,sniext+1,host+1,midsld-2,midsld,midsld+2,endhost-1"
    ],
    "targets": [
+    {
+     "host": "instagram.com",
+     "asn": 32934
+    },
     {
      "asn": 32934
     },
@@ -134,8 +142,8 @@
     12
    ],
    "first": "2026-10-18",
-   "last": "2026-12-03",
-   "nfqws2": "1.4.2"
+   "last": "2026-12-04",
+   "nfqws2": "1.4.4"
   }
  ]
 }

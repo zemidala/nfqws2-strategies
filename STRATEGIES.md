@@ -1,12 +1,12 @@
 # Strategies by provider / Стратегии по провайдерам
 
-Strategies: 32 · providers: 16 · updated 2026-12-04 18:38 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
+Strategies: 32 · providers: 16 · updated 2026-12-04 23:05 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
 
-Стратегий: 32, провайдеров: 16, обновлено 2026-12-04 18:38 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
+Стратегий: 32, провайдеров: 16, обновлено 2026-12-04 23:05 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
 
 | AS | Provider / Провайдер | Strategies / Стратегий | Confirmed / Подтверждений | Updated / Обновлено |
 |---|---|---|---|---|
-| [AS12389](providers/AS12389.md) | ROSTELECOM-AS PJSC Rostelecom | 4 | 58 | 2026-12-04 |
+| [AS12389](providers/AS12389.md) | ROSTELECOM-AS PJSC Rostelecom | 4 | 59 | 2026-12-04 |
 | [AS8359](providers/AS8359.md) | MTS MTS PJSC | 5 | 31 | 2026-12-04 |
 | [AS8402](providers/AS8402.md) | CORBINA-AS PJSC | 2 | 20 | 2026-12-04 |
 | [AS16345](providers/AS16345.md) | BEE-AS PJSC | 3 | 12 | 2026-11-28 |

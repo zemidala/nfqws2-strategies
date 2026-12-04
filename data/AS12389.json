@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-04T04:23:14Z",
+ "updated": "2026-12-04T23:05:17Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -97,7 +97,7 @@
      "host": "wide-youtube.l.google.com"
     }
    ],
-   "reports": 31,
+   "reports": 32,
    "users": [
     "cbf1a33d3e93",
     "391e472ae421",
@@ -129,7 +129,8 @@
     "r018e9fa118fd",
     "r4ccef01c49f1",
     "r0e3be5f78aed",
-    "rd0e6e1c3e622"
+    "rd0e6e1c3e622",
+    "re16ad9c0bb66"
    ],
    "fails": 0,
    "fail_users": [],
@@ -141,7 +142,7 @@
    ],
    "first": "2026-10-07",
    "last": "2026-12-04",
-   "nfqws2": "1.4.2+community111-1",
+   "nfqws2": "1.5.2",
    "last_fail": "2026-11-26"
   },
   {

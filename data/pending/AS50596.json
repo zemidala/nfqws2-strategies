@@ -1,7 +1,7 @@
 {
  "asn": 50596,
  "provider": "",
- "updated": "2026-12-04T18:32:35Z",
+ "updated": "2026-12-04T18:38:36Z",
  "items": [
   {
    "id": "7be1d31c0e7f",
@@ -10,6 +10,33 @@
    "proto": "tls",
    "steps": [
     "--lua-desync=fake:blob=fake_default_tls:tcp_flags_set=SYN",
+    "--lua-desync=multidisorder:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rb0f2a60b2295"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "nfqws2": "1.4.4",
+   "by": "rb0f2a60b2295"
+  },
+  {
+   "id": "331371a1178f",
+   "asn": 50596,
+   "provider": "ITNET33 Informatsionnye Tekhnologii LLC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=fake_default_tls:tcp_flags_set=SYN:tcp_ts=-600000:tls_mod=rnd,dupsid,sni=ya.ru",
     "--lua-desync=multidisorder:pos=1,midsld"
    ],
    "targets": [

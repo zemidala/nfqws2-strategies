@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-05T01:05:14Z",
+ "updated": "2026-12-05T01:07:13Z",
  "total": 32,
  "providers": [
   {
@@ -64,7 +64,7 @@
    "provider": "SEVSTAR Lancom Ltd.",
    "count": 1,
    "reports": 5,
-   "updated": "2026-11-23T01:05:48Z"
+   "updated": "2026-12-05T01:07:13Z"
   },
   {
    "asn": 51973,

@@ -1,14 +1,14 @@
 # Strategies by provider / Стратегии по провайдерам
 
-Strategies: 32 · providers: 16 · updated 2026-12-04 23:05 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
+Strategies: 32 · providers: 16 · updated 2026-12-05 01:05 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
 
-Стратегий: 32, провайдеров: 16, обновлено 2026-12-04 23:05 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
+Стратегий: 32, провайдеров: 16, обновлено 2026-12-05 01:05 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
 
 | AS | Provider / Провайдер | Strategies / Стратегий | Confirmed / Подтверждений | Updated / Обновлено |
 |---|---|---|---|---|
-| [AS12389](providers/AS12389.md) | ROSTELECOM-AS PJSC Rostelecom | 4 | 59 | 2026-12-04 |
-| [AS8359](providers/AS8359.md) | MTS MTS PJSC | 5 | 31 | 2026-12-04 |
-| [AS8402](providers/AS8402.md) | CORBINA-AS PJSC | 2 | 20 | 2026-12-04 |
+| [AS12389](providers/AS12389.md) | ROSTELECOM-AS PJSC Rostelecom | 4 | 59 | 2026-12-05 |
+| [AS8359](providers/AS8359.md) | MTS MTS PJSC | 5 | 31 | 2026-12-05 |
+| [AS8402](providers/AS8402.md) | CORBINA-AS PJSC | 2 | 20 | 2026-12-05 |
 | [AS16345](providers/AS16345.md) | BEE-AS PJSC | 3 | 12 | 2026-11-28 |
 | [AS35539](providers/AS35539.md) | INFOLINK-T-AS Information and Communication Technologies LLC | 3 | 12 | 2026-11-15 |
 | [AS60840](providers/AS60840.md) | TELECOMSERVICEVRN OJSC Telecom-Service | 2 | 8 | 2026-12-04 |
@@ -16,7 +16,7 @@ Strategies: 32 · providers: 16 · updated 2026-12-04 23:05 UTC. Find your provi
 | [AS12714](providers/AS12714.md) | MEGAFON-AS PJSC MegaFon | 1 | 6 | 2026-12-04 |
 | [AS35816](providers/AS35816.md) | SEVSTAR Lancom Ltd. | 1 | 5 | 2026-11-23 |
 | [AS51973](providers/AS51973.md) | KOLT-AS Koltushsky Internet Ltd | 3 | 3 | 2026-11-01 |
-| [AS13335](providers/AS13335.md) | CLOUDFLARENET - Cloudflare, Inc. | 1 | 3 | 2026-12-02 |
+| [AS13335](providers/AS13335.md) | CLOUDFLARENET - Cloudflare, Inc. | 1 | 3 | 2026-12-05 |
 | [AS51570](providers/AS51570.md) | SPB-AS JSC | 1 | 3 | 2026-11-17 |
 | [AS60095](providers/AS60095.md) | NN-AS JSC | 1 | 2 | 2026-11-12 |
 | [AS31370](providers/AS31370.md) | MOSLINE-AS OOO | 1 | 1 | 2026-10-29 |

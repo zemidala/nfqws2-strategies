@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-05T01:05:14Z",
+ "updated": "2026-12-05T23:05:18Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -142,7 +142,7 @@
    ],
    "first": "2026-10-07",
    "last": "2026-12-05",
-   "nfqws2": "1.4.4",
+   "nfqws2": "1.4.2",
    "last_fail": "2026-11-26"
   },
   {

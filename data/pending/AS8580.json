@@ -1,7 +1,7 @@
 {
  "asn": 8580,
  "provider": "",
- "updated": "2026-12-03T20:20:08Z",
+ "updated": "2026-12-05T10:51:25Z",
  "items": [
   {
    "id": "664844d99b96",
@@ -54,6 +54,34 @@
    "first": "2026-12-03",
    "last": "2026-12-03",
    "nfqws2": "1.4.3",
+   "by": "r959e2a687163",
+   "author": "NNov"
+  },
+  {
+   "id": "8ea1fca5b800",
+   "asn": 8580,
+   "provider": "SANDY MTS PJSC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=tls_clienthello:badsum",
+    "--lua-desync=multisplit:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r959e2a687163"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "nfqws2": "1.5.2",
    "by": "r959e2a687163",
    "author": "NNov"
   }

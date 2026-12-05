@@ -1,1 +1,0 @@
-{"t":"2026-12-05T12:14:08Z","who":"rf64b5fe25a8e","ip":"9f6a01f21a7d","name":"","items":[{"kind":"share","asn":50512,"provider":"BARNAUL-AS JSC ","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tls_mod=rnd,dupsid,sni=ozon.ru:tcp_md5","--lua-desync=multisplit:pos=1,midsld"],"net":15169,"host":"youtube.com","nfqws2":"1.5.2","ui":"1.39.1"}]}

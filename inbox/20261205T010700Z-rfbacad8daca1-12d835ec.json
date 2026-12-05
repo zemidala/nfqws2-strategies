@@ -1,1 +1,0 @@
-{"t":"2026-12-05T01:07:00Z","who":"rfbacad8daca1","ip":"1288f355c9de","name":"jert","items":[{"kind":"works","asn":35816,"provider":"SEVSTAR Lancom Ltd.","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":15169,"host":"youtube.com","nfqws2":"1.4.4","ui":"1.39.1"}]}

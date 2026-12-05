@@ -1,0 +1,1 @@
+{"t":"2026-12-05T01:05:04Z","who":"rfcb9f23bb9f7","ip":"4a8bde595bf5","name":"","items":[{"kind":"works","asn":13335,"provider":"CLOUDFLARENET - Cloudflare, Inc.","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":15169,"host":"youtube.com","nfqws2":"1.5.2","ui":"1.39.1"}]}

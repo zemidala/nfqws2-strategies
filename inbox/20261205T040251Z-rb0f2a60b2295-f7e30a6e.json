@@ -1,0 +1,1 @@
+{"t":"2026-12-05T04:02:51Z","who":"rb0f2a60b2295","ip":"9084f198e0bf","name":"Медведь","items":[{"kind":"share","asn":50596,"provider":"ITNET33 Informatsionnye Tekhnologii LLC","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tcp_flags_unset=ACK","--lua-desync=multidisorder:pos=1,midsld"],"net":15169,"host":"youtube.com","nfqws2":"1.5.2","ui":"1.39.1"}]}

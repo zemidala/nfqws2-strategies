@@ -1,7 +1,7 @@
 {
  "asn": 196705,
  "provider": "",
- "updated": "2026-12-01T09:07:06Z",
+ "updated": "2026-12-06T20:38:25Z",
  "items": [
   {
    "id": "d47c89ed39f0",
@@ -78,6 +78,33 @@
    "first": "2026-12-01",
    "last": "2026-12-01",
    "nfqws2": "1.4.1",
+   "by": "rd9e517740f6d"
+  },
+  {
+   "id": "5aac2ee4f5b0",
+   "asn": 196705,
+   "provider": "Ardinvest Ardinvest LTD",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=0x00000000:tcp_ts=-1000",
+    "--lua-desync=multidisorder:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "facebook.com",
+     "asn": 32934
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rd9e517740f6d"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "nfqws2": "1.5.2",
    "by": "rd9e517740f6d"
   }
  ]

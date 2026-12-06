@@ -1,7 +1,7 @@
 {
  "asn": 25513,
  "provider": "",
- "updated": "2026-11-25T14:03:39Z",
+ "updated": "2026-12-06T21:32:51Z",
  "items": [
   {
    "id": "58e5d8b5d96a",
@@ -110,6 +110,34 @@
    "last": "2026-11-25",
    "nfqws2": "1.3.3",
    "by": "rc6b789f6c501"
+  },
+  {
+   "id": "c617cf37c366",
+   "asn": 25513,
+   "provider": "ASN-MGTS-USPD PJSC Moscow city telephone network",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=tls_clienthello:tcp_seq=-10000",
+    "--lua-desync=multidisorder:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "instagram.com",
+     "asn": 32934
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "re65d5c520879"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "nfqws2": "1.5.2",
+   "by": "re65d5c520879",
+   "author": "HexMaster"
   }
  ]
 }

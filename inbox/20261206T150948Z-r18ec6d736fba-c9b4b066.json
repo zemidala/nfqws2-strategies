@@ -1,0 +1,1 @@
+{"t":"2026-12-06T15:09:48Z","who":"r18ec6d736fba","ip":"c10fbcf714ab","name":"","items":[{"kind":"share","asn":41275,"provider":"LEALTA-AS Lovitel LLC","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":32934,"host":"","nfqws2":"1.5.2","ui":"1.39.1"}]}

@@ -1,1 +1,0 @@
-{"t":"2026-12-06T21:32:39Z","who":"re65d5c520879","ip":"d5ee568ca03b","name":"HexMaster","items":[{"kind":"share","asn":25513,"provider":"ASN-MGTS-USPD PJSC Moscow city telephone network","proto":"tls","steps":["--lua-desync=fake:blob=tls_clienthello:tcp_seq=-10000","--lua-desync=multidisorder:pos=1,midsld"],"net":32934,"host":"instagram.com","nfqws2":"1.5.2","ui":"1.39.1"}]}

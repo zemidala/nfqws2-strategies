@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-12-07T01:05:57Z",
- "total": 32,
+ "updated": "2026-12-07T20:46:57Z",
+ "total": 33,
  "providers": [
   {
    "asn": 12389,
@@ -86,6 +86,13 @@
    "count": 1,
    "reports": 3,
    "updated": "2026-11-17T01:05:16Z"
+  },
+  {
+   "asn": 3216,
+   "provider": "SOVAM-AS PJSC",
+   "count": 1,
+   "reports": 2,
+   "updated": "2026-12-07T20:46:57Z"
   },
   {
    "asn": 60095,

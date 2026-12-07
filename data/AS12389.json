@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-07T01:05:24Z",
+ "updated": "2026-12-07T01:05:57Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -340,6 +340,9 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "asn": 210756
+    },
     {
      "asn": 45102
     },

@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-12-08T01:05:44Z",
- "total": 33,
+ "updated": "2026-12-08T12:01:38Z",
+ "total": 34,
  "providers": [
   {
    "asn": 12389,
@@ -114,6 +114,13 @@
    "count": 1,
    "reports": 1,
    "updated": "2026-10-23T13:33:12Z"
+  },
+  {
+   "asn": 206820,
+   "provider": "NICE-TELECOM-AS Nice Telecom LLC",
+   "count": 1,
+   "reports": 1,
+   "updated": "2026-12-08T12:01:38Z"
   },
   {
    "asn": 215439,

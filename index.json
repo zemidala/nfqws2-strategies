@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-08T01:05:22Z",
+ "updated": "2026-12-08T01:05:44Z",
  "total": 33,
  "providers": [
   {
@@ -22,7 +22,7 @@
    "provider": "CORBINA-AS PJSC",
    "count": 2,
    "reports": 21,
-   "updated": "2026-12-07T01:05:57Z"
+   "updated": "2026-12-08T01:05:44Z"
   },
   {
    "asn": 16345,

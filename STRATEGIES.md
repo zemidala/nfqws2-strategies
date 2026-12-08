@@ -8,7 +8,7 @@ Strategies: 33 · providers: 17 · updated 2026-12-08 01:05 UTC. Find your provi
 |---|---|---|---|---|
 | [AS12389](providers/AS12389.md) | ROSTELECOM-AS PJSC Rostelecom | 4 | 64 | 2026-12-08 |
 | [AS8359](providers/AS8359.md) | MTS MTS PJSC | 5 | 31 | 2026-12-07 |
-| [AS8402](providers/AS8402.md) | CORBINA-AS PJSC | 2 | 21 | 2026-12-07 |
+| [AS8402](providers/AS8402.md) | CORBINA-AS PJSC | 2 | 21 | 2026-12-08 |
 | [AS16345](providers/AS16345.md) | BEE-AS PJSC | 3 | 12 | 2026-11-28 |
 | [AS35539](providers/AS35539.md) | INFOLINK-T-AS Information and Communication Technologies LLC | 3 | 12 | 2026-11-15 |
 | [AS60840](providers/AS60840.md) | TELECOMSERVICEVRN OJSC Telecom-Service | 2 | 8 | 2026-12-06 |

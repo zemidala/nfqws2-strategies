@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-08T19:21:05Z",
+ "updated": "2026-12-09T01:05:31Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -156,6 +156,10 @@
    ],
    "targets": [
     {
+     "host": "discord.com",
+     "asn": 13335
+    },
+    {
      "host": "www.instagram.com",
      "asn": 32934
     },
@@ -215,7 +219,7 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-19",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nfqws2": "1.5.2",
    "by": "r0c18b64605cc",
    "author": "Ammatias"

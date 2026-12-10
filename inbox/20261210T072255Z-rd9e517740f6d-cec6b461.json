@@ -1,0 +1,1 @@
+{"t":"2026-12-10T07:22:55Z","who":"rd9e517740f6d","ip":"e95cbc7b2c05","name":"","items":[{"kind":"share","asn":196705,"provider":"Ardinvest Ardinvest LTD","proto":"tls","steps":["--lua-desync=fake:blob=0x00000000:tcp_md5","--lua-desync=multidisorder:pos=1,midsld"],"net":32934,"host":"facebook.com","nfqws2":"1.5.2","ui":"1.39.2"}]}

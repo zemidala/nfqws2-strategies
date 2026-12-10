@@ -1,0 +1,33 @@
+{
+ "asn": 206066,
+ "provider": "",
+ "updated": "2026-12-10T13:56:14Z",
+ "items": [
+  {
+   "id": "0e818d01fc48",
+   "asn": 206066,
+   "provider": "TELEDOM-AS Teledom LLC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=multidisorder:pos=midsld"
+   ],
+   "targets": [
+    {
+     "host": "i.ytimg.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r1adb04defaff"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "nfqws2": "1.5.2",
+   "by": "r1adb04defaff"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "asn": 208544,
+ "provider": "",
+ "updated": "2026-12-10T18:05:06Z",
+ "items": [
+  {
+   "id": "196cc3d40b86",
+   "asn": 208544,
+   "provider": "PAUTINA05 Shahaev Gadzhi Abdurahmanovich",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=fake_default_tls:tcp_flags_unset=ACK",
+    "--lua-desync=multidisorder:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r02e86bb450d1"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "nfqws2": "1.5.2",
+   "by": "r02e86bb450d1",
+   "author": "Urgabomqys"
+  }
+ ]
+}

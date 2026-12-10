@@ -1,1 +1,0 @@
-{"t":"2026-12-10T14:49:12Z","who":"r1adb04defaff","ip":"c69259b9a8d3","name":"","items":[{"kind":"share","asn":206066,"provider":"TELEDOM-AS Teledom LLC","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tls_mod=rnd,dupsid,sni=vk.com:tcp_md5","--lua-desync=multisplit:pos=1,midsld"],"net":32934,"host":"","nfqws2":"1.5.2","ui":"1.39.2"}]}

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-09T02:05:42Z",
+ "updated": "2026-12-10T01:05:14Z",
  "total": 34,
  "providers": [
   {
@@ -43,7 +43,7 @@
    "provider": "TELECOMSERVICEVRN OJSC Telecom-Service",
    "count": 2,
    "reports": 8,
-   "updated": "2026-12-06T01:05:15Z"
+   "updated": "2026-12-10T01:05:14Z"
   },
   {
    "asn": 25513,

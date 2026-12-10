@@ -301,3 +301,5 @@
 {"asn": 12389, "id": "49d741e9692c", "ip": "ce539c8badf1", "kind": "works", "result": "same", "t": "2026-12-09T01:05:11Z", "who": "r13ea4ad8c7b8"}
 {"asn": 12389, "id": "7f89114d1bd0", "ip": "7a8cb58eaa76", "kind": "works", "result": "confirmed", "t": "2026-12-09T02:05:30Z", "who": "ra85ae8b64d42"}
 {"asn": 12389, "id": "7f89114d1bd0", "ip": "7a8cb58eaa76", "kind": "works", "result": "same", "t": "2026-12-09T02:07:37Z", "who": "ra85ae8b64d42"}
+{"asn": 60840, "id": "547dfd7d52f4", "ip": "820d468240f8", "kind": "works", "result": "confirmed", "t": "2026-12-10T01:05:03Z", "who": "rd7f145da4f8b"}
+{"asn": 60840, "id": "e4f032ac33d2", "ip": "820d468240f8", "kind": "works", "result": "confirmed", "t": "2026-12-10T01:05:03Z", "who": "rd7f145da4f8b"}

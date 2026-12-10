@@ -1,1 +1,0 @@
-{"t":"2026-12-10T18:04:52Z","who":"r02e86bb450d1","ip":"7c966292cf89","name":"Urgabomqys","items":[{"kind":"share","asn":208544,"provider":"PAUTINA05 Shahaev Gadzhi Abdurahmanovich","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tcp_flags_unset=ACK","--lua-desync=multidisorder:pos=1,midsld"],"net":15169,"host":"youtube.com","nfqws2":"1.5.2","ui":"1.39.2"}]}

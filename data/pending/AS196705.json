@@ -1,7 +1,7 @@
 {
  "asn": 196705,
  "provider": "",
- "updated": "2026-12-10T10:12:13Z",
+ "updated": "2026-12-10T10:42:32Z",
  "items": [
   {
    "id": "d47c89ed39f0",
@@ -174,6 +174,33 @@
    "targets": [
     {
      "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rd9e517740f6d"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "nfqws2": "1.5.2",
+   "by": "rd9e517740f6d"
+  },
+  {
+   "id": "78af160e2167",
+   "asn": 196705,
+   "provider": "Ardinvest Ardinvest LTD",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=fake_default_tls:badsum",
+    "--lua-desync=multisplit:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "googlevideo.com",
      "asn": 15169
     }
    ],

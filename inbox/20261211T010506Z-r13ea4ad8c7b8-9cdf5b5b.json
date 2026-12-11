@@ -1,1 +1,0 @@
-{"t":"2026-12-11T01:05:06Z","who":"r13ea4ad8c7b8","ip":"46d9ce5906b2","name":"","items":[{"kind":"works","asn":12389,"provider":"ROSTELECOM-AS PJSC Rostelecom","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":13335,"host":"discord.com","nfqws2":"1.5.2","ui":"1.39.2"}]}

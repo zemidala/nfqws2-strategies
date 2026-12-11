@@ -1,1 +1,0 @@
-{"t":"2026-12-11T06:27:09Z","who":"r852c75cdf20e","ip":"f774d8b67d84","name":"spawn2","items":[{"kind":"share","asn":21017,"provider":"VSI-AS PJSC Rostelecom","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:badsum","--lua-desync=multisplit:pos=1,midsld"],"net":15169,"host":"youtube.com","nfqws2":"1.5.3","ui":"1.39.2"}]}

@@ -1,0 +1,1 @@
+{"t":"2026-12-11T17:52:35Z","who":"r84f82fbc0435","ip":"062db40c6229","name":"","items":[{"kind":"share","asn":28812,"provider":"JSCBIS-AS PJSC ","proto":"tls","steps":["--lua-desync=multisplit:pos=1,midsld:seqovl=568:seqovl_pattern=0x000100002112a442766f6963652d636865636b21"],"net":32934,"host":"instagram.com","nfqws2":"1.5.3","ui":"1.40.0"}]}

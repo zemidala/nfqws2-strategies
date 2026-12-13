@@ -1,7 +1,7 @@
 {
  "asn": 8359,
  "provider": "MTS MTS PJSC",
- "updated": "2026-12-07T01:05:24Z",
+ "updated": "2026-12-13T19:06:58Z",
  "items": [
   {
    "id": "cf88516fcd18",
@@ -12,6 +12,9 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "asn": 16509
+    },
     {
      "asn": 20473
     },
@@ -81,8 +84,8 @@
     55
    ],
    "first": "2026-11-12",
-   "last": "2026-12-07",
-   "nfqws2": "1.4.4",
+   "last": "2026-12-13",
+   "nfqws2": "1.5.3",
    "by": "a889e76d30ce"
   },
   {
@@ -207,6 +210,9 @@
    ],
    "targets": [
     {
+     "asn": 16509
+    },
+    {
      "host": "facebook.com",
      "asn": 32934
     },
@@ -244,8 +250,8 @@
     60
    ],
    "first": "2026-11-13",
-   "last": "2026-12-07",
-   "nfqws2": "1.4.4",
+   "last": "2026-12-13",
+   "nfqws2": "1.5.3",
    "by": "a889e76d30ce"
   },
   {

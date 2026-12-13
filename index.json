@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-12T23:05:15Z",
+ "updated": "2026-12-13T01:05:22Z",
  "total": 34,
  "providers": [
   {
@@ -8,7 +8,7 @@
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
    "reports": 66,
-   "updated": "2026-12-12T23:05:15Z"
+   "updated": "2026-12-13T01:05:22Z"
   },
   {
    "asn": 8359,
@@ -57,7 +57,7 @@
    "provider": "MEGAFON-AS PJSC MegaFon",
    "count": 1,
    "reports": 6,
-   "updated": "2026-12-04T01:15:14Z"
+   "updated": "2026-12-13T01:05:22Z"
   },
   {
    "asn": 35816,

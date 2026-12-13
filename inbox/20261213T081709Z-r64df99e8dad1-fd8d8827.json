@@ -1,1 +1,0 @@
-{"t":"2026-12-13T08:17:09Z","who":"r64df99e8dad1","ip":"05e8864e1495","name":"","items":[{"kind":"share","asn":12714,"provider":"MEGAFON-AS PJSC MegaFon","proto":"tls","steps":["--lua-desync=fake:blob=tls_clienthello:repeats=6:tcp_md5","--lua-desync=fakedsplit:pos=1:tcp_md5"],"net":15169,"host":"googlevideo.com","nfqws2":"1.5.3","ui":"1.41.0"}]}

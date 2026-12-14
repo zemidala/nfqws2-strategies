@@ -1,0 +1,35 @@
+{
+ "asn": 42893,
+ "provider": "NWLINK-AS Home Internet Ltd",
+ "updated": "2026-12-14T20:20:12Z",
+ "items": [
+  {
+   "id": "f790284320a2",
+   "asn": 42893,
+   "provider": "NWLINK-AS Home Internet Ltd",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
+   ],
+   "targets": [
+    {
+     "host": "redirector.googlevideo.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "f2c86fc92650"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [
+    62
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "nfqws2": "1.5.3",
+   "by": "f2c86fc92650"
+  }
+ ]
+}

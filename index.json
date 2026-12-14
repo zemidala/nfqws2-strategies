@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-12-14T17:47:01Z",
- "total": 34,
+ "updated": "2026-12-14T20:20:12Z",
+ "total": 35,
  "providers": [
   {
    "asn": 12389,
@@ -114,6 +114,13 @@
    "count": 1,
    "reports": 1,
    "updated": "2026-10-23T13:33:12Z"
+  },
+  {
+   "asn": 42893,
+   "provider": "NWLINK-AS Home Internet Ltd",
+   "count": 1,
+   "reports": 1,
+   "updated": "2026-12-14T20:20:12Z"
   },
   {
    "asn": 206820,

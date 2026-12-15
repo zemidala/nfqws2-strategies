@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-12-15T01:12:33Z",
- "total": 35,
+ "updated": "2026-12-15T09:32:26Z",
+ "total": 36,
  "providers": [
   {
    "asn": 12389,
@@ -121,6 +121,13 @@
    "count": 1,
    "reports": 1,
    "updated": "2026-12-14T20:20:12Z"
+  },
+  {
+   "asn": 58096,
+   "provider": "Elit-TV-AS Viter Evgeniy Vasilevich",
+   "count": 1,
+   "reports": 1,
+   "updated": "2026-12-15T09:32:26Z"
   },
   {
    "asn": 206820,

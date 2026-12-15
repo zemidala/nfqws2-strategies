@@ -1,0 +1,35 @@
+{
+ "asn": 58096,
+ "provider": "Elit-TV-AS Viter Evgeniy Vasilevich",
+ "updated": "2026-12-15T09:32:26Z",
+ "items": [
+  {
+   "id": "16fedbcd0d9b",
+   "asn": 58096,
+   "provider": "Elit-TV-AS Viter Evgeniy Vasilevich",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=multisplit:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "network-test.debian.org",
+     "asn": 54113
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "2f70af372f9d"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [
+    63
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "nfqws2": "1.5.3",
+   "by": "2f70af372f9d"
+  }
+ ]
+}

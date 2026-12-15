@@ -1,8 +1,8 @@
 # Strategies by provider / Стратегии по провайдерам
 
-Strategies: 35 · providers: 19 · updated 2026-12-15 01:12 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
+Strategies: 36 · providers: 20 · updated 2026-12-15 09:32 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
 
-Стратегий: 35, провайдеров: 19, обновлено 2026-12-15 01:12 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
+Стратегий: 36, провайдеров: 20, обновлено 2026-12-15 09:32 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
 
 | AS | Provider / Провайдер | Strategies / Стратегий | Confirmed / Подтверждений | Updated / Обновлено |
 |---|---|---|---|---|
@@ -23,5 +23,6 @@ Strategies: 35 · providers: 19 · updated 2026-12-15 01:12 UTC. Find your provi
 | [AS31370](providers/AS31370.md) | MOSLINE-AS OOO | 1 | 1 | 2026-10-29 |
 | [AS39927](providers/AS39927.md) | Elight-AS E-Light-Telecom Ltd. | 1 | 1 | 2026-10-23 |
 | [AS42893](providers/AS42893.md) | NWLINK-AS Home Internet Ltd | 1 | 1 | 2026-12-14 |
+| [AS58096](providers/AS58096.md) | Elit-TV-AS Viter Evgeniy Vasilevich | 1 | 1 | 2026-12-15 |
 | [AS206820](providers/AS206820.md) | NICE-TELECOM-AS Nice Telecom LLC | 1 | 1 | 2026-12-08 |
 | [AS215439](providers/AS215439.md) | PLAY2GO-NET PLAY2GO INTERNATIONAL LIMITED | 1 | 1 | 2026-10-07 |

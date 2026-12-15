@@ -1,0 +1,1 @@
+{"t":"2026-12-15T01:12:23Z","who":"r4322f09f8ea1","ip":"22a343758c75","name":"qiwich","items":[{"kind":"works","asn":12714,"provider":"MEGAFON-AS PJSC MegaFon","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":13335,"host":"rutracker.org","nfqws2":"1.5.3","ui":"1.41.0"}]}

@@ -1,1 +1,0 @@
-{"t":"2026-12-15T14:20:48Z","who":"rdb18ae7802d5","ip":"0fc1ca021940","name":"","items":[{"kind":"share","asn":44604,"provider":"KVANT-TELECOM-AS JSC KVANT-TELEKOM","proto":"tls","steps":["--lua-desync=fake:blob=tls_clienthello:tcp_md5","--lua-desync=multisplit:pos=1,midsld"],"net":15169,"host":"youtube.com","nfqws2":"1.5.4","ui":"1.42.1"}]}

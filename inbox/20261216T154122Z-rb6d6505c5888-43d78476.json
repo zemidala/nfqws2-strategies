@@ -1,1 +1,0 @@
-{"t":"2026-12-16T15:41:22Z","who":"rb6d6505c5888","ip":"a4c676464a7a","name":"","items":[{"kind":"share","asn":12389,"provider":"ROSTELECOM-AS PJSC Rostelecom","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_quic:repeats=4"],"net":15169,"host":"youtube.com","nfqws2":"1.5.4","ui":"1.44.1"}]}

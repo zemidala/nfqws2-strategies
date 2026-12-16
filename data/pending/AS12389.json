@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "",
- "updated": "2026-12-14T17:47:01Z",
+ "updated": "2026-12-16T15:41:37Z",
  "items": [
   {
    "id": "c6816250d95a",
@@ -139,6 +139,32 @@
    "last": "2026-12-14",
    "nfqws2": "1.5.4",
    "by": "rc8c94d9a959d"
+  },
+  {
+   "id": "1718b3035485",
+   "asn": 12389,
+   "provider": "ROSTELECOM-AS PJSC Rostelecom",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=fake_default_quic:repeats=4"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rb6d6505c5888"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "nfqws2": "1.5.4",
+   "by": "rb6d6505c5888"
   }
  ]
 }

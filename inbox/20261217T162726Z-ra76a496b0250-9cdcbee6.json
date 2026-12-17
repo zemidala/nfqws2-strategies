@@ -1,0 +1,1 @@
+{"t":"2026-12-17T16:27:26Z","who":"ra76a496b0250","ip":"d5bf46118902","name":"","items":[{"kind":"share","asn":42610,"provider":"NCNET-AS PJSC Rostelecom","proto":"tls","steps":["--lua-desync=fake:blob=tls_clienthello:tls_mod=rnd,dupsid,sni=www.google.com:ip_autottl=-2,3-20","--lua-desync=multisplit:pos=1,midsld"],"net":15169,"host":"youtube.com","nfqws2":"1.5.4","ui":"1.44.3"}]}

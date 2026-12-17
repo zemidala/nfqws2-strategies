@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-17T23:05:48Z",
+ "updated": "2026-12-17T23:06:19Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -96,7 +96,7 @@
      "host": "wide-youtube.l.google.com"
     }
    ],
-   "reports": 41,
+   "reports": 42,
    "users": [
     "cbf1a33d3e93",
     "391e472ae421",
@@ -138,7 +138,8 @@
     "r968f87947e3a",
     "rb6d6505c5888",
     "r9db2073c2e98",
-    "r185ada426692"
+    "r185ada426692",
+    "r059346dd6c22"
    ],
    "fails": 0,
    "fail_users": [],
@@ -162,6 +163,9 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "asn": 197574
+    },
     {
      "host": "discord.com"
     },
@@ -222,7 +226,7 @@
      "asn": 20473
     }
    ],
-   "reports": 15,
+   "reports": 16,
    "users": [
     "r0c18b64605cc",
     "r0e3be5f78aed",
@@ -238,7 +242,8 @@
     "rc8c94d9a959d",
     "r9db2073c2e98",
     "r185ada426692",
-    "r40e35284a92d"
+    "r40e35284a92d",
+    "r059346dd6c22"
    ],
    "fails": 0,
    "fail_users": [],
@@ -299,7 +304,7 @@
      "asn": 13335
     }
    ],
-   "reports": 12,
+   "reports": 13,
    "users": [
     "cbf1a33d3e93",
     "r40e35284a92d",
@@ -312,7 +317,8 @@
     "r4ccef01c49f1",
     "r796665d4599a",
     "r0e3be5f78aed",
-    "r185ada426692"
+    "r185ada426692",
+    "r059346dd6c22"
    ],
    "fails": 3,
    "fail_users": [
@@ -407,7 +413,7 @@
      "asn": 13335
     }
    ],
-   "reports": 11,
+   "reports": 12,
    "users": [
     "cbf1a33d3e93",
     "f5f1c37ebcf1",
@@ -419,7 +425,8 @@
     "r796665d4599a",
     "rfcd31f6d6d89",
     "r4ccef01c49f1",
-    "r185ada426692"
+    "r185ada426692",
+    "r059346dd6c22"
    ],
    "fails": 4,
    "fail_users": [

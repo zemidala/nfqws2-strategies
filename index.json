@@ -1,28 +1,28 @@
 {
  "version": 2,
- "updated": "2026-12-18T00:05:24Z",
+ "updated": "2026-12-18T01:05:14Z",
  "total": 36,
  "providers": [
   {
    "asn": 12389,
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
-   "reports": 83,
-   "updated": "2026-12-18T00:05:24Z"
+   "reports": 86,
+   "updated": "2026-12-18T01:05:14Z"
   },
   {
    "asn": 8359,
    "provider": "MTS MTS PJSC",
    "count": 5,
    "reports": 31,
-   "updated": "2026-12-17T01:05:13Z"
+   "updated": "2026-12-18T01:05:14Z"
   },
   {
    "asn": 8402,
    "provider": "CORBINA-AS PJSC",
    "count": 2,
-   "reports": 22,
-   "updated": "2026-12-17T04:05:49Z"
+   "reports": 23,
+   "updated": "2026-12-18T01:05:14Z"
   },
   {
    "asn": 16345,

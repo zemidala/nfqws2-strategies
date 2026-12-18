@@ -1,1 +1,0 @@
-{"t":"2026-12-18T02:59:55Z","who":"r44f6087cede8","ip":"990df988f343","name":"","items":[{"kind":"works","asn":12389,"provider":"ROSTELECOM-AS PJSC Rostelecom","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":32934,"host":"instagram.com","nfqws2":"1.6.1","ui":"1.44.5"}]}

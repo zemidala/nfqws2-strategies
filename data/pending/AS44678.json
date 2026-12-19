@@ -1,0 +1,35 @@
+{
+ "asn": 44678,
+ "provider": "",
+ "updated": "2026-12-19T18:22:31Z",
+ "items": [
+  {
+   "id": "930ddd94e743",
+   "asn": 44678,
+   "provider": "TVT-NET INKO Ltd.",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=tls_clienthello:tcp_md5",
+    "--lua-desync=multisplit:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r9090dc5b424d"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "nfqws2": "1.6.2",
+   "by": "r9090dc5b424d",
+   "author": "sedoidead"
+  }
+ ]
+}

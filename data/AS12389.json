@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-19T01:05:32Z",
+ "updated": "2026-12-19T04:11:58Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -101,7 +101,7 @@
      "host": "wide-youtube.l.google.com"
     }
    ],
-   "reports": 43,
+   "reports": 44,
    "users": [
     "cbf1a33d3e93",
     "391e472ae421",
@@ -145,7 +145,8 @@
     "r9db2073c2e98",
     "r185ada426692",
     "r059346dd6c22",
-    "r6d0bc409474a"
+    "r6d0bc409474a",
+    "r071c11d4e0d6"
    ],
    "fails": 0,
    "fail_users": [],
@@ -157,7 +158,7 @@
    ],
    "first": "2026-10-07",
    "last": "2026-12-19",
-   "nfqws2": "1.6.2",
+   "nfqws2": "1.5.4",
    "last_fail": "2026-11-26"
   },
   {
@@ -236,7 +237,7 @@
      "asn": 20473
     }
    ],
-   "reports": 20,
+   "reports": 21,
    "users": [
     "r0c18b64605cc",
     "r0e3be5f78aed",
@@ -257,14 +258,15 @@
     "r2c79537ae252",
     "r44f6087cede8",
     "r6d0bc409474a",
-    "rb6d6505c5888"
+    "rb6d6505c5888",
+    "r071c11d4e0d6"
    ],
    "fails": 0,
    "fail_users": [],
    "issues": [],
    "first": "2026-11-19",
    "last": "2026-12-19",
-   "nfqws2": "1.6.2",
+   "nfqws2": "1.5.4",
    "by": "r0c18b64605cc",
    "author": "Ammatias"
   },

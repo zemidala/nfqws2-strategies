@@ -1,0 +1,1 @@
+{"t":"2026-12-19T01:56:47Z","who":"r86d9686b1ee5","ip":"a8a7a2c6b4ff","name":"Void_Rose","items":[{"kind":"share","asn":35815,"provider":"URALCOMSETI-AS LLC Cifrovie Seti Urala","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":15169,"host":"","nfqws2":"1.5.4","ui":"1.44.5"}]}

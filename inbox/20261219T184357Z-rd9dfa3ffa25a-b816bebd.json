@@ -1,1 +1,0 @@
-{"t":"2026-12-19T18:43:57Z","who":"rd9dfa3ffa25a","ip":"ceeb07db3521","name":"","items":[{"kind":"share","asn":35807,"provider":"AS-SKYNET-SPB SkyNet Ltd.","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":13335,"host":"","nfqws2":"1.6.2","ui":"1.46.0"}]}

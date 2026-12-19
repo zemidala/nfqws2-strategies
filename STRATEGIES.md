@@ -1,8 +1,8 @@
 # Strategies by provider / Стратегии по провайдерам
 
-Strategies: 36 · providers: 20 · updated 2026-12-19 18:44 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
+Strategies: 37 · providers: 21 · updated 2026-12-19 20:42 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
 
-Стратегий: 36, провайдеров: 20, обновлено 2026-12-19 18:44 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
+Стратегий: 37, провайдеров: 21, обновлено 2026-12-19 20:42 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
 
 | AS | Provider / Провайдер | Strategies / Стратегий | Confirmed / Подтверждений | Updated / Обновлено |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Strategies: 36 · providers: 20 · updated 2026-12-19 18:44 UTC. Find your provi
 | [AS13335](providers/AS13335.md) | CLOUDFLARENET - Cloudflare, Inc. | 1 | 3 | 2026-12-05 |
 | [AS51570](providers/AS51570.md) | SPB-AS JSC | 1 | 3 | 2026-11-17 |
 | [AS3216](providers/AS3216.md) | SOVAM-AS PJSC | 1 | 2 | 2026-12-07 |
+| [AS35807](providers/AS35807.md) | AS-SKYNET-SPB SkyNet Ltd. | 1 | 2 | 2026-12-19 |
 | [AS60095](providers/AS60095.md) | NN-AS JSC | 1 | 2 | 2026-11-12 |
 | [AS31370](providers/AS31370.md) | MOSLINE-AS OOO | 1 | 1 | 2026-10-29 |
 | [AS39927](providers/AS39927.md) | Elight-AS E-Light-Telecom Ltd. | 1 | 1 | 2026-10-23 |

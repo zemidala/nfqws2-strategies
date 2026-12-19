@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2026-12-19T18:44:13Z",
- "total": 36,
+ "updated": "2026-12-19T20:42:28Z",
+ "total": 37,
  "providers": [
   {
    "asn": 12389,
@@ -93,6 +93,13 @@
    "count": 1,
    "reports": 2,
    "updated": "2026-12-07T20:46:57Z"
+  },
+  {
+   "asn": 35807,
+   "provider": "AS-SKYNET-SPB SkyNet Ltd.",
+   "count": 1,
+   "reports": 2,
+   "updated": "2026-12-19T20:42:28Z"
   },
   {
    "asn": 60095,

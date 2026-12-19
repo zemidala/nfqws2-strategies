@@ -1,7 +1,7 @@
 {
  "asn": 60840,
  "provider": "TELECOMSERVICEVRN OJSC Telecom-Service",
- "updated": "2026-12-16T01:05:17Z",
+ "updated": "2026-12-19T01:05:32Z",
  "items": [
   {
    "id": "547dfd7d52f4",
@@ -72,8 +72,8 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-03",
-   "last": "2026-12-16",
-   "nfqws2": "1.5.4",
+   "last": "2026-12-19",
+   "nfqws2": "1.6.2",
    "by": "rcd0d9899ad7d"
   },
   {

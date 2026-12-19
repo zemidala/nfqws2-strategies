@@ -1,7 +1,7 @@
 {
  "asn": 25513,
  "provider": "ASN-MGTS-USPD PJSC Moscow city telephone network",
- "updated": "2026-11-28T08:04:01Z",
+ "updated": "2026-12-19T01:05:32Z",
  "items": [
   {
    "id": "646e06cf900d",
@@ -14,6 +14,9 @@
     "--lua-desync=multisplit:pos=1:seqovl=664:seqovl_pattern=tls_sferum"
    ],
    "targets": [
+    {
+     "asn": 16509
+    },
     {
      "asn": 13335
     },
@@ -42,11 +45,12 @@
      "asn": 15169
     }
    ],
-   "reports": 3,
+   "reports": 4,
    "users": [
     "be52e68733e1",
     "r0ff3df072cbd",
-    "r577ca468f1ad"
+    "r577ca468f1ad",
+    "r02a4eeed5b8b"
    ],
    "fails": 1,
    "fail_users": [
@@ -56,8 +60,8 @@
     45
    ],
    "first": "2026-11-02",
-   "last": "2026-11-28",
-   "nfqws2": "1.3.4",
+   "last": "2026-12-19",
+   "nfqws2": "1.6.2",
    "last_fail": "2026-11-28"
   },
   {
@@ -71,6 +75,9 @@
     "--lua-desync=multisplit:pos=1:seqovl=664:seqovl_pattern=tls_max"
    ],
    "targets": [
+    {
+     "asn": 16509
+    },
     {
      "host": "www.youtube.com",
      "asn": 15169
@@ -100,11 +107,12 @@
      "asn": 13335
     }
    ],
-   "reports": 3,
+   "reports": 4,
    "users": [
     "r0ff3df072cbd",
     "r577ca468f1ad",
-    "rf1dd84229a34"
+    "rf1dd84229a34",
+    "r02a4eeed5b8b"
    ],
    "fails": 2,
    "fail_users": [
@@ -116,8 +124,8 @@
     8
    ],
    "first": "2026-10-12",
-   "last": "2026-11-28",
-   "nfqws2": "1.3.4",
+   "last": "2026-12-19",
+   "nfqws2": "1.6.2",
    "last_fail": "2026-11-28"
   }
  ]

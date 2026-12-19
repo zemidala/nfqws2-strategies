@@ -1,28 +1,28 @@
 {
  "version": 2,
- "updated": "2026-12-19T00:05:24Z",
+ "updated": "2026-12-19T01:05:32Z",
  "total": 36,
  "providers": [
   {
    "asn": 12389,
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
-   "reports": 90,
-   "updated": "2026-12-19T00:05:24Z"
+   "reports": 91,
+   "updated": "2026-12-19T01:05:32Z"
   },
   {
    "asn": 8359,
    "provider": "MTS MTS PJSC",
    "count": 5,
    "reports": 31,
-   "updated": "2026-12-18T01:05:14Z"
+   "updated": "2026-12-19T01:05:32Z"
   },
   {
    "asn": 8402,
    "provider": "CORBINA-AS PJSC",
    "count": 2,
-   "reports": 23,
-   "updated": "2026-12-18T04:05:39Z"
+   "reports": 27,
+   "updated": "2026-12-19T01:05:32Z"
   },
   {
    "asn": 16345,
@@ -39,18 +39,18 @@
    "updated": "2026-11-15T15:45:25Z"
   },
   {
+   "asn": 25513,
+   "provider": "ASN-MGTS-USPD PJSC Moscow city telephone network",
+   "count": 2,
+   "reports": 8,
+   "updated": "2026-12-19T01:05:32Z"
+  },
+  {
    "asn": 60840,
    "provider": "TELECOMSERVICEVRN OJSC Telecom-Service",
    "count": 2,
    "reports": 8,
-   "updated": "2026-12-16T01:05:17Z"
-  },
-  {
-   "asn": 25513,
-   "provider": "ASN-MGTS-USPD PJSC Moscow city telephone network",
-   "count": 2,
-   "reports": 6,
-   "updated": "2026-11-28T08:04:01Z"
+   "updated": "2026-12-19T01:05:32Z"
   },
   {
    "asn": 12714,

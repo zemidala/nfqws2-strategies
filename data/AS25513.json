@@ -1,7 +1,7 @@
 {
  "asn": 25513,
  "provider": "ASN-MGTS-USPD PJSC Moscow city telephone network",
- "updated": "2026-12-19T01:05:32Z",
+ "updated": "2026-12-20T01:06:19Z",
  "items": [
   {
    "id": "646e06cf900d",
@@ -60,7 +60,7 @@
     45
    ],
    "first": "2026-11-02",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "nfqws2": "1.6.2",
    "last_fail": "2026-11-28"
   },
@@ -124,7 +124,7 @@
     8
    ],
    "first": "2026-10-12",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "nfqws2": "1.6.2",
    "last_fail": "2026-11-28"
   }

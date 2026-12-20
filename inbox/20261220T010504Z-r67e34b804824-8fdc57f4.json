@@ -1,1 +1,0 @@
-{"t":"2026-12-20T01:05:04Z","who":"r67e34b804824","ip":"52eebab8da7b","name":"DuBRaW","items":[{"kind":"works","asn":12389,"provider":"ROSTELECOM-AS PJSC Rostelecom","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":13335,"host":"x.com","nfqws2":"1.5.4","ui":"1.39.2"}]}

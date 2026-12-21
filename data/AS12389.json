@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-21T01:33:37Z",
+ "updated": "2026-12-21T23:06:16Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -176,6 +176,9 @@
    ],
    "targets": [
     {
+     "host": "googlevideo.com"
+    },
+    {
      "host": "i.ytimg.com",
      "asn": 15169
     },
@@ -205,10 +208,6 @@
     {
      "host": "linkedin.com",
      "asn": 396982
-    },
-    {
-     "host": "googlevideo.com",
-     "asn": 15169
     },
     {
      "asn": 16509
@@ -419,6 +418,9 @@
    ],
    "targets": [
     {
+     "host": "googlevideo.com"
+    },
+    {
      "host": "i.ytimg.com",
      "asn": 15169
     },
@@ -450,10 +452,6 @@
     },
     {
      "host": "youtube.com",
-     "asn": 15169
-    },
-    {
-     "host": "googlevideo.com",
      "asn": 15169
     },
     {

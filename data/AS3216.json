@@ -1,7 +1,7 @@
 {
  "asn": 3216,
  "provider": "SOVAM-AS PJSC",
- "updated": "2026-12-20T01:05:29Z",
+ "updated": "2026-12-21T01:05:37Z",
  "items": [
   {
    "id": "b8f82807b212",
@@ -12,6 +12,9 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "asn": 24940
+    },
     {
      "asn": 13335
     },
@@ -28,8 +31,8 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-14",
-   "last": "2026-12-20",
-   "nfqws2": "1.5.3",
+   "last": "2026-12-21",
+   "nfqws2": "1.6.2",
    "by": "r1ea96ccf6f07"
   }
  ]

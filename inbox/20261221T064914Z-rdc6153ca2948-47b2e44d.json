@@ -1,0 +1,1 @@
+{"t":"2026-12-21T06:49:14Z","who":"rdc6153ca2948","ip":"69196b4b88e5","name":"","items":[{"kind":"share","asn":8439,"provider":"AIST PJSC Rostelecom","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tls_mod=rnd,dupsid,sni=vk.com:tcp_md5","--lua-desync=multisplit:pos=1,midsld"],"net":13335,"host":"x.com","nfqws2":"1.6.2","ui":"1.46.2"}]}

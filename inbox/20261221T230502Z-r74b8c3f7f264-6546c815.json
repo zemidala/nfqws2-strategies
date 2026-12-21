@@ -1,0 +1,1 @@
+{"t":"2026-12-21T23:05:02Z","who":"r74b8c3f7f264","ip":"aafd34eea3e0","name":"","items":[{"kind":"works","asn":8359,"provider":"MTS MTS PJSC","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":13335,"host":"discord.com","nfqws2":"1.6.2","ui":"1.46.3"}]}

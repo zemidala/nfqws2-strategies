@@ -1,1 +1,0 @@
-{"t":"2026-12-22T12:17:15Z","who":"r0b8023e276b5","ip":"56756a6bd662","name":"","items":[{"kind":"share","asn":57378,"provider":"ROSTOV-AS JSC ","proto":"tls","steps":["--lua-desync=fake:blob=tls_clienthello:tcp_seq=-10000","--lua-desync=multidisorder:pos=1,midsld"],"net":15169,"host":"youtube.com","nfqws2":"1.6.2","ui":"1.47.0"}]}

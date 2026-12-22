@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-22T01:05:51Z",
+ "updated": "2026-12-22T01:08:45Z",
  "total": 37,
  "providers": [
   {
@@ -28,8 +28,8 @@
    "asn": 16345,
    "provider": "BEE-AS PJSC",
    "count": 3,
-   "reports": 12,
-   "updated": "2026-11-28T01:06:22Z"
+   "reports": 14,
+   "updated": "2026-12-22T01:08:45Z"
   },
   {
    "asn": 35539,
@@ -64,7 +64,7 @@
    "provider": "SEVSTAR Lancom Ltd.",
    "count": 1,
    "reports": 5,
-   "updated": "2026-12-05T01:07:13Z"
+   "updated": "2026-12-22T01:08:45Z"
   },
   {
    "asn": 51973,

@@ -1,7 +1,7 @@
 {
  "asn": 35807,
  "provider": "AS-SKYNET-SPB SkyNet Ltd.",
- "updated": "2026-12-19T20:42:28Z",
+ "updated": "2026-12-22T01:05:21Z",
  "items": [
   {
    "id": "2c90852b067b",
@@ -13,6 +13,13 @@
     "--lua-desync=multidisorder:pos=midsld"
    ],
    "targets": [
+    {
+     "asn": 15169
+    },
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    },
     {
      "host": "facebook.com",
      "asn": 32934
@@ -31,7 +38,7 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-19",
-   "last": "2026-12-19",
+   "last": "2026-12-22",
    "nfqws2": "1.6.2",
    "by": "rd0650b741050",
    "author": "anonim934592056"

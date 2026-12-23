@@ -1,7 +1,7 @@
 {
  "asn": 35807,
  "provider": "",
- "updated": "2026-12-21T19:39:43Z",
+ "updated": "2026-12-23T11:21:19Z",
  "items": [
   {
    "id": "619f48375457",
@@ -403,6 +403,32 @@
    "last": "2026-12-21",
    "nfqws2": "1.6.2",
    "by": "rd9dfa3ffa25a"
+  },
+  {
+   "id": "2a9ddb67ec86",
+   "asn": 35807,
+   "provider": "AS-SKYNET-SPB SkyNet Ltd.",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=fake_default_tls:tcp_md5:tls_mod=rnd,dupsid,padencap"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r98d8ad442ad5"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "nfqws2": "1.6.2",
+   "by": "r98d8ad442ad5"
   }
  ]
 }

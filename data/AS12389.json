@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-23T01:05:23Z",
+ "updated": "2026-12-23T23:06:21Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -433,6 +433,10 @@
     "--lua-desync=hostfakesplit:host=mail.ru:tcp_ts=-600000:tcp_ts_up"
    ],
    "targets": [
+    {
+     "host": "chatgpt.com",
+     "asn": 213905
+    },
     {
      "asn": 8075
     },

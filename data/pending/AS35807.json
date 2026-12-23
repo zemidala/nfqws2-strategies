@@ -1,7 +1,7 @@
 {
  "asn": 35807,
  "provider": "",
- "updated": "2026-12-23T16:42:46Z",
+ "updated": "2026-12-23T20:24:27Z",
  "items": [
   {
    "id": "619f48375457",
@@ -442,6 +442,33 @@
    "targets": [
     {
      "asn": 44901
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rd9dfa3ffa25a"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "nfqws2": "1.6.2",
+   "by": "rd9dfa3ffa25a"
+  },
+  {
+   "id": "a101d2fbba93",
+   "asn": 35807,
+   "provider": "AS-SKYNET-SPB SkyNet Ltd.",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=stun2:repeats=8:tcp_ts=-600000:tcp_ts_up:tcp_seq=10000",
+    "--lua-desync=fake:blob=tls_clienthello2:repeats=8:tcp_ts=-600000:tcp_ts_up:tcp_seq=10000",
+    "--lua-desync=multisplit:pos=1:seqovl=664:seqovl_pattern=tls_clienthello2"
+   ],
+   "targets": [
+    {
+     "asn": 53667
     }
    ],
    "reports": 1,

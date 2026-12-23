@@ -1,0 +1,1 @@
+{"t":"2026-12-23T11:21:04Z","who":"r98d8ad442ad5","ip":"8d061238dffb","name":"","items":[{"kind":"share","asn":35807,"provider":"AS-SKYNET-SPB SkyNet Ltd.","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tcp_md5:tls_mod=rnd,dupsid,padencap"],"net":15169,"host":"youtube.com","nfqws2":"1.6.2","ui":"1.48.0"}]}

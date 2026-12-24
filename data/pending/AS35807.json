@@ -1,7 +1,7 @@
 {
  "asn": 35807,
  "provider": "",
- "updated": "2026-12-24T10:22:58Z",
+ "updated": "2026-12-24T10:40:24Z",
  "items": [
   {
    "id": "619f48375457",
@@ -575,6 +575,31 @@
     {
      "host": "discord.media",
      "asn": 13335
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rd9dfa3ffa25a"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "nfqws2": "1.6.2",
+   "by": "rd9dfa3ffa25a"
+  },
+  {
+   "id": "9d7a73f130c3",
+   "asn": 35807,
+   "provider": "AS-SKYNET-SPB SkyNet Ltd.",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=fake_default_tls:tcp_flags_unset=ACK:tls_mod=rnd,dupsid,padencap"
+   ],
+   "targets": [
+    {
+     "asn": 54113
     }
    ],
    "reports": 1,

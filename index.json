@@ -1,14 +1,14 @@
 {
  "version": 2,
- "updated": "2026-12-23T23:06:21Z",
+ "updated": "2026-12-24T01:05:18Z",
  "total": 37,
  "providers": [
   {
    "asn": 12389,
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
-   "reports": 99,
-   "updated": "2026-12-23T23:06:21Z"
+   "reports": 104,
+   "updated": "2026-12-24T01:05:18Z"
   },
   {
    "asn": 8359,
@@ -22,7 +22,7 @@
    "provider": "CORBINA-AS PJSC",
    "count": 2,
    "reports": 27,
-   "updated": "2026-12-20T01:05:29Z"
+   "updated": "2026-12-24T01:05:18Z"
   },
   {
    "asn": 16345,
@@ -57,7 +57,7 @@
    "provider": "MEGAFON-AS PJSC MegaFon",
    "count": 1,
    "reports": 6,
-   "updated": "2026-12-15T01:12:33Z"
+   "updated": "2026-12-24T01:05:18Z"
   },
   {
    "asn": 35816,

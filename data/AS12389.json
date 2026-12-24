@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-23T23:06:21Z",
+ "updated": "2026-12-24T01:05:18Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -12,6 +12,13 @@
     "--lua-desync=hostfakesplit:host=www.google.com:tcp_ts=-600000:tcp_ts_up"
    ],
    "targets": [
+    {
+     "asn": 16509
+    },
+    {
+     "host": "rr3---sn-4g5ednd7.googlevideo.com",
+     "asn": 15169
+    },
     {
      "asn": 8075
     },
@@ -111,7 +118,7 @@
      "host": "wide-youtube.l.google.com"
     }
    ],
-   "reports": 45,
+   "reports": 48,
    "users": [
     "cbf1a33d3e93",
     "391e472ae421",
@@ -157,7 +164,10 @@
     "r059346dd6c22",
     "r6d0bc409474a",
     "r071c11d4e0d6",
-    "r8c9293045381"
+    "r8c9293045381",
+    "r95e0cdc72351",
+    "r9e372e90af54",
+    "r4fc0121918f6"
    ],
    "fails": 0,
    "fail_users": [],
@@ -168,7 +178,7 @@
     2
    ],
    "first": "2026-10-07",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "nfqws2": "1.6.2",
    "last_fail": "2026-11-26"
   },
@@ -181,6 +191,10 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "host": "rr3---sn-4g5ednd7.googlevideo.com",
+     "asn": 15169
+    },
     {
      "asn": 20940
     },
@@ -266,7 +280,7 @@
      "asn": 20473
     }
    ],
-   "reports": 24,
+   "reports": 26,
    "users": [
     "r0c18b64605cc",
     "r0e3be5f78aed",
@@ -291,13 +305,15 @@
     "r071c11d4e0d6",
     "r67e34b804824",
     "r8c9293045381",
-    "r968f87947e3a"
+    "r968f87947e3a",
+    "r95e0cdc72351",
+    "r9e372e90af54"
    ],
    "fails": 0,
    "fail_users": [],
    "issues": [],
    "first": "2026-11-19",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "nfqws2": "1.6.2",
    "by": "r0c18b64605cc",
    "author": "Ammatias"

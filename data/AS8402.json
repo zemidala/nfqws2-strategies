@@ -1,7 +1,7 @@
 {
  "asn": 8402,
  "provider": "CORBINA-AS PJSC",
- "updated": "2026-12-20T01:05:29Z",
+ "updated": "2026-12-24T01:05:18Z",
  "items": [
   {
    "id": "0adf38777f40",
@@ -85,7 +85,7 @@
     25
    ],
    "first": "2026-10-25",
-   "last": "2026-12-20",
+   "last": "2026-12-24",
    "nfqws2": "1.6.2"
   },
   {
@@ -97,6 +97,9 @@
     "--lua-desync=multidisorder:pos=1,sniext+1,host+1,midsld-2,midsld,midsld+2,endhost-1"
    ],
    "targets": [
+    {
+     "asn": 13335
+    },
     {
      "asn": 15169
     },
@@ -160,7 +163,7 @@
     12
    ],
    "first": "2026-10-18",
-   "last": "2026-12-20",
+   "last": "2026-12-24",
    "nfqws2": "1.6.2",
    "last_fail": "2026-12-04"
   }

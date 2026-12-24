@@ -1,1 +1,0 @@
-{"t":"2026-12-24T18:42:49Z","who":"r017b5b66b472","ip":"bee23137d485","name":"Kotangens","items":[{"kind":"share","asn":41733,"provider":"ZTELECOM-AS JSC ","proto":"tls","steps":["--lua-desync=hostfakesplit:host=google.com:tcp_md5:tcp_ts_up"],"net":15169,"host":"googlevideo.com","nfqws2":"1.6.2","ui":"1.48.2"}]}

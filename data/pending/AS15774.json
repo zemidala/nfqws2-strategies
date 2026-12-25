@@ -1,7 +1,7 @@
 {
  "asn": 15774,
  "provider": "",
- "updated": "2026-12-17T14:07:23Z",
+ "updated": "2026-12-25T11:49:34Z",
  "items": [
   {
    "id": "63df32772950",
@@ -56,6 +56,31 @@
    "nfqws2": "1.5.4",
    "by": "ra78b6c852c2e",
    "author": "Barista"
+  },
+  {
+   "id": "c9c994b8d494",
+   "asn": 15774,
+   "provider": "TTK-RTL Limited Liability Company",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
+   ],
+   "targets": [
+    {
+     "asn": 14061
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r465c7b1cf7e5"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "nfqws2": "1.6.5",
+   "by": "r465c7b1cf7e5"
   }
  ]
 }

@@ -1,1 +1,0 @@
-{"t":"2026-12-25T11:49:22Z","who":"r465c7b1cf7e5","ip":"841d859150e1","name":"","items":[{"kind":"share","asn":15774,"provider":"TTK-RTL Limited Liability Company ","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":14061,"host":"","nfqws2":"1.6.5","ui":"1.49.0"}]}

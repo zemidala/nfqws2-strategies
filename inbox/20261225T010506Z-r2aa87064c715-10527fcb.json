@@ -1,1 +1,0 @@
-{"t":"2026-12-25T01:05:06Z","who":"r2aa87064c715","ip":"4cd2b4cd82df","name":"","items":[{"kind":"works","asn":3216,"provider":"SOVAM-AS PJSC ","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":13335,"host":"discord.com","nfqws2":"1.5.4","ui":"1.43.1"}]}

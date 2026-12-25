@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-25T22:05:40Z",
+ "updated": "2026-12-25T23:05:50Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -183,7 +183,7 @@
    ],
    "first": "2026-10-07",
    "last": "2026-12-25",
-   "nfqws2": "1.6.5",
+   "nfqws2": "1.6.2",
    "last_fail": "2026-11-26"
   },
   {
@@ -195,6 +195,10 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "host": "googlevideo.com",
+     "asn": 15169
+    },
     {
      "asn": 201012
     },
@@ -210,9 +214,6 @@
     },
     {
      "asn": 16276
-    },
-    {
-     "host": "googlevideo.com"
     },
     {
      "host": "i.ytimg.com",
@@ -327,7 +328,7 @@
    "issues": [],
    "first": "2026-11-19",
    "last": "2026-12-25",
-   "nfqws2": "1.6.5",
+   "nfqws2": "1.6.2",
    "by": "r0c18b64605cc",
    "author": "Ammatias"
   },
@@ -451,7 +452,7 @@
    ],
    "first": "2026-10-08",
    "last": "2026-12-25",
-   "nfqws2": "1.6.5",
+   "nfqws2": "1.6.2",
    "last_fail": "2026-11-30"
   },
   {
@@ -466,6 +467,10 @@
    ],
    "targets": [
     {
+     "host": "googlevideo.com",
+     "asn": 15169
+    },
+    {
      "asn": 201012
     },
     {
@@ -477,9 +482,6 @@
     },
     {
      "asn": 20940
-    },
-    {
-     "host": "googlevideo.com"
     },
     {
      "host": "i.ytimg.com",
@@ -552,7 +554,7 @@
    ],
    "first": "2026-10-07",
    "last": "2026-12-25",
-   "nfqws2": "1.6.5",
+   "nfqws2": "1.6.2",
    "last_fail": "2026-11-30"
   }
  ]

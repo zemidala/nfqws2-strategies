@@ -11,7 +11,7 @@ Strategies: 37 · providers: 21 · updated 2026-12-25 01:05 UTC. Find your provi
 | [AS8402](providers/AS8402.md) | CORBINA-AS PJSC | 2 | 27 | 2026-12-24 |
 | [AS16345](providers/AS16345.md) | BEE-AS PJSC | 3 | 14 | 2026-12-22 |
 | [AS35539](providers/AS35539.md) | INFOLINK-T-AS Information and Communication Technologies LLC | 3 | 12 | 2026-11-15 |
-| [AS25513](providers/AS25513.md) | ASN-MGTS-USPD PJSC Moscow city telephone network | 2 | 8 | 2026-12-22 |
+| [AS25513](providers/AS25513.md) | ASN-MGTS-USPD PJSC Moscow city telephone network | 2 | 8 | 2026-12-25 |
 | [AS60840](providers/AS60840.md) | TELECOMSERVICEVRN OJSC Telecom-Service | 2 | 8 | 2026-12-20 |
 | [AS12714](providers/AS12714.md) | MEGAFON-AS PJSC MegaFon | 1 | 6 | 2026-12-24 |
 | [AS35816](providers/AS35816.md) | SEVSTAR Lancom Ltd. | 1 | 5 | 2026-12-22 |

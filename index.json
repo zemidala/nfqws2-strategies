@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-25T01:05:24Z",
+ "updated": "2026-12-25T01:05:49Z",
  "total": 37,
  "providers": [
   {
@@ -43,7 +43,7 @@
    "provider": "ASN-MGTS-USPD PJSC Moscow city telephone network",
    "count": 2,
    "reports": 8,
-   "updated": "2026-12-22T01:05:51Z"
+   "updated": "2026-12-25T01:05:49Z"
   },
   {
    "asn": 60840,

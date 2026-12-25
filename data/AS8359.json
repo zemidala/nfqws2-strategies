@@ -1,7 +1,7 @@
 {
  "asn": 8359,
  "provider": "MTS MTS PJSC",
- "updated": "2026-12-25T01:05:24Z",
+ "updated": "2026-12-25T19:06:54Z",
  "items": [
   {
    "id": "cf88516fcd18",
@@ -86,7 +86,7 @@
    ],
    "first": "2026-11-12",
    "last": "2026-12-25",
-   "nfqws2": "1.6.2",
+   "nfqws2": "1.6.5",
    "by": "a889e76d30ce"
   },
   {
@@ -102,6 +102,10 @@
     "--lua-desync=fake:blob=fake_default_quic:repeats=6"
    ],
    "targets": [
+    {
+     "host": "x.com",
+     "asn": 13335
+    },
     {
      "host": "www.instagram.com",
      "asn": 32934
@@ -146,7 +150,7 @@
    ],
    "first": "2026-11-12",
    "last": "2026-12-25",
-   "nfqws2": "1.6.2",
+   "nfqws2": "1.6.5",
    "by": "a889e76d30ce"
   },
   {

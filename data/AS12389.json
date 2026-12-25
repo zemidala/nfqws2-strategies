@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-25T04:11:31Z",
+ "updated": "2026-12-25T18:05:25Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -183,7 +183,7 @@
    ],
    "first": "2026-10-07",
    "last": "2026-12-25",
-   "nfqws2": "1.6.2",
+   "nfqws2": "1.6.5",
    "last_fail": "2026-11-26"
   },
   {
@@ -287,7 +287,7 @@
      "asn": 20473
     }
    ],
-   "reports": 28,
+   "reports": 29,
    "users": [
     "r0c18b64605cc",
     "r0e3be5f78aed",
@@ -316,14 +316,15 @@
     "r95e0cdc72351",
     "r9e372e90af54",
     "r67b3e244dcbb",
-    "rb46ed373f482"
+    "rb46ed373f482",
+    "r5888510b95d3"
    ],
    "fails": 0,
    "fail_users": [],
    "issues": [],
    "first": "2026-11-19",
    "last": "2026-12-25",
-   "nfqws2": "1.6.2",
+   "nfqws2": "1.6.5",
    "by": "r0c18b64605cc",
    "author": "Ammatias"
   },

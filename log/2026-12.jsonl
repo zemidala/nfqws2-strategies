@@ -895,3 +895,5 @@
 {"asn": 216363, "id": "10f24e3506fa", "ip": "adb96ab19f5b", "kind": "share", "result": "pending", "t": "2026-12-25T08:13:47Z", "who": "r58e31981adf1"}
 {"asn": 15774, "id": "c9c994b8d494", "ip": "841d859150e1", "kind": "share", "result": "pending", "t": "2026-12-25T11:49:22Z", "who": "r465c7b1cf7e5"}
 {"asn": 24955, "id": "2c7b034cd026", "ip": "77d34d533323", "kind": "share", "result": "pending", "t": "2026-12-25T15:03:53Z", "who": "r258e733889e6"}
+{"asn": 12389, "id": "7f89114d1bd0", "ip": "bc5ab1e42425", "kind": "works", "result": "confirmed", "t": "2026-12-25T18:05:11Z", "who": "r5888510b95d3"}
+{"asn": 12389, "id": "49d741e9692c", "ip": "bc5ab1e42425", "kind": "works", "result": "confirmed", "t": "2026-12-25T18:05:11Z", "who": "r5888510b95d3"}

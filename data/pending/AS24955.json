@@ -1,7 +1,7 @@
 {
  "asn": 24955,
  "provider": "",
- "updated": "2026-12-03T07:01:57Z",
+ "updated": "2026-12-25T15:04:10Z",
  "items": [
   {
    "id": "29c01f811de8",
@@ -81,6 +81,33 @@
    "last": "2026-12-03",
    "nfqws2": "1.4.3",
    "by": "r51fd95e8d19c"
+  },
+  {
+   "id": "2c7b034cd026",
+   "asn": 24955,
+   "provider": "UBN-AS JSC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=hostfakesplit:host=google.com:tcp_md5:tcp_ts_up"
+   ],
+   "targets": [
+    {
+     "host": "googlevideo.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r258e733889e6"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-25",
+   "last": "2026-12-25",
+   "nfqws2": "1.6.5",
+   "by": "r258e733889e6",
+   "author": "dolka21"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "asn": 35807,
  "provider": "AS-SKYNET-SPB SkyNet Ltd.",
- "updated": "2026-12-25T01:05:24Z",
+ "updated": "2026-12-26T01:05:31Z",
  "items": [
   {
    "id": "2c90852b067b",
@@ -38,7 +38,7 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-19",
-   "last": "2026-12-25",
+   "last": "2026-12-26",
    "nfqws2": "1.6.5",
    "by": "rd0650b741050",
    "author": "anonim934592056"

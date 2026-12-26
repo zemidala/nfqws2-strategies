@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-26T01:05:16Z",
+ "updated": "2026-12-26T01:05:31Z",
  "total": 37,
  "providers": [
   {
@@ -8,7 +8,7 @@
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
    "reports": 109,
-   "updated": "2026-12-26T01:05:16Z"
+   "updated": "2026-12-26T01:05:31Z"
   },
   {
    "asn": 8359,
@@ -43,7 +43,7 @@
    "provider": "ASN-MGTS-USPD PJSC Moscow city telephone network",
    "count": 2,
    "reports": 8,
-   "updated": "2026-12-25T01:05:49Z"
+   "updated": "2026-12-26T01:05:31Z"
   },
   {
    "asn": 60840,
@@ -64,7 +64,7 @@
    "provider": "SEVSTAR Lancom Ltd.",
    "count": 1,
    "reports": 5,
-   "updated": "2026-12-22T01:08:45Z"
+   "updated": "2026-12-26T01:05:31Z"
   },
   {
    "asn": 51973,
@@ -99,7 +99,7 @@
    "provider": "AS-SKYNET-SPB SkyNet Ltd.",
    "count": 1,
    "reports": 2,
-   "updated": "2026-12-25T01:05:24Z"
+   "updated": "2026-12-26T01:05:31Z"
   },
   {
    "asn": 60095,

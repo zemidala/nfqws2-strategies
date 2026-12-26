@@ -1,7 +1,7 @@
 {
  "asn": 49136,
  "provider": "",
- "updated": "2026-12-26T14:58:04Z",
+ "updated": "2026-12-26T20:15:52Z",
  "items": [
   {
    "id": "ca63a58ad0cf",
@@ -17,6 +17,32 @@
     {
      "host": "youtube.com",
      "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r8c6e7b1940fe"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "nfqws2": "1.6.5",
+   "by": "r8c6e7b1940fe"
+  },
+  {
+   "id": "fac960dbf7f7",
+   "asn": 49136,
+   "provider": "TELECOM-NETWORKS-AS Telenet Ltd.",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=multisplit:pos=1:seqovl=1:seqovl_pattern=tls_clienthello"
+   ],
+   "targets": [
+    {
+     "host": "rutracker.org",
+     "asn": 13335
     }
    ],
    "reports": 1,

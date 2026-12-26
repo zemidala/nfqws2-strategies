@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-26T01:06:22Z",
+ "updated": "2026-12-26T18:05:39Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -12,6 +12,13 @@
     "--lua-desync=hostfakesplit:host=www.google.com:tcp_ts=-600000:tcp_ts_up"
    ],
    "targets": [
+    {
+     "host": "twitch.tv",
+     "asn": 54113
+    },
+    {
+     "asn": 32934
+    },
     {
      "host": "discord.com"
     },
@@ -111,13 +118,6 @@
     {
      "host": "i.ytimg.com",
      "asn": 15169
-    },
-    {
-     "host": "www.svoboda.org",
-     "asn": 20940
-    },
-    {
-     "host": "wide-youtube.l.google.com"
     }
    ],
    "reports": 50,
@@ -195,6 +195,13 @@
     "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
    ],
    "targets": [
+    {
+     "host": "twitch.tv",
+     "asn": 54113
+    },
+    {
+     "asn": 32934
+    },
     {
      "host": "googlevideo.com",
      "asn": 15169
@@ -346,6 +353,13 @@
    ],
    "targets": [
     {
+     "host": "twitch.tv",
+     "asn": 54113
+    },
+    {
+     "asn": 32934
+    },
+    {
      "asn": 201012
     },
     {
@@ -421,7 +435,7 @@
      "asn": 13335
     }
    ],
-   "reports": 15,
+   "reports": 16,
    "users": [
     "cbf1a33d3e93",
     "f5f1c37ebcf1",
@@ -437,7 +451,8 @@
     "r059346dd6c22",
     "r2c79537ae252",
     "r6d0bc409474a",
-    "r8c9293045381"
+    "r8c9293045381",
+    "r5888510b95d3"
    ],
    "fails": 4,
    "fail_users": [
@@ -453,7 +468,7 @@
    ],
    "first": "2026-10-08",
    "last": "2026-12-26",
-   "nfqws2": "1.6.2",
+   "nfqws2": "1.6.5",
    "last_fail": "2026-11-30"
   },
   {
@@ -467,6 +482,13 @@
     "--lua-desync=hostfakesplit:host=mail.ru:tcp_ts=-600000:tcp_ts_up"
    ],
    "targets": [
+    {
+     "host": "twitch.tv",
+     "asn": 54113
+    },
+    {
+     "asn": 32934
+    },
     {
      "host": "googlevideo.com",
      "asn": 15169
@@ -526,7 +548,7 @@
      "asn": 13335
     }
    ],
-   "reports": 15,
+   "reports": 16,
    "users": [
     "cbf1a33d3e93",
     "r40e35284a92d",
@@ -542,7 +564,8 @@
     "r185ada426692",
     "r059346dd6c22",
     "r2c79537ae252",
-    "r8c9293045381"
+    "r8c9293045381",
+    "r5888510b95d3"
    ],
    "fails": 3,
    "fail_users": [
@@ -555,7 +578,7 @@
    ],
    "first": "2026-10-07",
    "last": "2026-12-26",
-   "nfqws2": "1.6.2",
+   "nfqws2": "1.6.5",
    "last_fail": "2026-11-30"
   }
  ]

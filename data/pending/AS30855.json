@@ -1,0 +1,33 @@
+{
+ "asn": 30855,
+ "provider": "",
+ "updated": "2026-12-26T08:54:21Z",
+ "items": [
+  {
+   "id": "cf38af9328c2",
+   "asn": 30855,
+   "provider": "Tele-plus-AS Tele-plus LLC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"
+   ],
+   "targets": [
+    {
+     "asn": 16509
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r9ed10b4ddfd1"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "nfqws2": "1.6.5",
+   "by": "r9ed10b4ddfd1",
+   "author": "11deathwalker11"
+  }
+ ]
+}

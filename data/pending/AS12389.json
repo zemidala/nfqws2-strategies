@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "",
- "updated": "2026-12-16T15:41:37Z",
+ "updated": "2026-12-26T01:00:00Z",
  "items": [
   {
    "id": "c6816250d95a",
@@ -165,6 +165,34 @@
    "last": "2026-12-16",
    "nfqws2": "1.5.4",
    "by": "rb6d6505c5888"
+  },
+  {
+   "id": "4c32beb9a692",
+   "asn": 12389,
+   "provider": "ROSTELECOM-AS PJSC Rostelecom",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=0x00000000:tcp_ack=-66000:tcp_ts_up",
+    "--lua-desync=multisplit:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "instagram.com",
+     "asn": 32934
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rb46ed373f482"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "nfqws2": "1.6.5",
+   "by": "rb46ed373f482",
+   "author": "eblanovi4"
   }
  ]
 }

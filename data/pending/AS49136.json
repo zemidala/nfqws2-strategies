@@ -1,0 +1,35 @@
+{
+ "asn": 49136,
+ "provider": "",
+ "updated": "2026-12-26T14:58:04Z",
+ "items": [
+  {
+   "id": "ca63a58ad0cf",
+   "asn": 49136,
+   "provider": "TELECOM-NETWORKS-AS Telenet Ltd.",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=0x00000000:ip_autottl=-2,3-20",
+    "--lua-desync=fake:blob=fake_default_tls:ip_autottl=-2,3-20:tls_mod=rnd,dupsid",
+    "--lua-desync=multisplit:pos=sniext+1"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r8c6e7b1940fe"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "nfqws2": "1.6.5",
+   "by": "r8c6e7b1940fe"
+  }
+ ]
+}

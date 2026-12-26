@@ -1,1 +1,0 @@
-{"t":"2026-12-26T08:54:09Z","who":"r9ed10b4ddfd1","ip":"9d5161663477","name":"11deathwalker11","items":[{"kind":"share","asn":30855,"provider":"Tele-plus-AS Tele-plus LLC","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":16509,"host":"","nfqws2":"1.6.5","ui":"1.50.0"}]}

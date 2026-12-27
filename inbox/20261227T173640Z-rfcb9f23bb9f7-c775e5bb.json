@@ -1,1 +1,0 @@
-{"t":"2026-12-27T17:36:40Z","who":"rfcb9f23bb9f7","ip":"2f8ab8d593a6","name":"","items":[{"kind":"fails","asn":13335,"provider":"CLOUDFLARENET - Cloudflare, Inc.","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":13335,"host":"rutracker.org","nfqws2":"1.6.5","ui":"1.52.0"}]}

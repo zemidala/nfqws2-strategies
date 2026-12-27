@@ -1,8 +1,8 @@
 # Strategies by provider / Стратегии по провайдерам
 
-Strategies: 37 · providers: 21 · updated 2026-12-27 07:15 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
+Strategies: 37 · providers: 21 · updated 2026-12-27 09:38 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
 
-Стратегий: 37, провайдеров: 21, обновлено 2026-12-27 07:15 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
+Стратегий: 37, провайдеров: 21, обновлено 2026-12-27 09:38 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
 
 | AS | Provider / Провайдер | Strategies / Стратегий | Confirmed / Подтверждений | Updated / Обновлено |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@ Strategies: 37 · providers: 21 · updated 2026-12-27 07:15 UTC. Find your provi
 | [AS8359](providers/AS8359.md) | MTS MTS PJSC | 5 | 32 | 2026-12-26 |
 | [AS8402](providers/AS8402.md) | CORBINA-AS PJSC | 2 | 27 | 2026-12-26 |
 | [AS16345](providers/AS16345.md) | BEE-AS PJSC | 3 | 14 | 2026-12-22 |
-| [AS35539](providers/AS35539.md) | INFOLINK-T-AS Information and Communication Technologies LLC | 3 | 12 | 2026-11-15 |
+| [AS35539](providers/AS35539.md) | INFOLINK-T-AS Information and Communication Technologies LLC | 3 | 13 | 2026-12-27 |
 | [AS25513](providers/AS25513.md) | ASN-MGTS-USPD PJSC Moscow city telephone network | 2 | 8 | 2026-12-27 |
 | [AS60840](providers/AS60840.md) | TELECOMSERVICEVRN OJSC Telecom-Service | 2 | 8 | 2026-12-20 |
 | [AS12714](providers/AS12714.md) | MEGAFON-AS PJSC MegaFon | 1 | 6 | 2026-12-26 |

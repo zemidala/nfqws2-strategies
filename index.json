@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-27T07:15:38Z",
+ "updated": "2026-12-27T09:38:23Z",
  "total": 37,
  "providers": [
   {
@@ -35,8 +35,8 @@
    "asn": 35539,
    "provider": "INFOLINK-T-AS Information and Communication Technologies LLC",
    "count": 3,
-   "reports": 12,
-   "updated": "2026-11-15T15:45:25Z"
+   "reports": 13,
+   "updated": "2026-12-27T09:38:23Z"
   },
   {
    "asn": 25513,

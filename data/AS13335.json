@@ -1,7 +1,7 @@
 {
  "asn": 13335,
  "provider": "CLOUDFLARENET - Cloudflare, Inc.",
- "updated": "2026-12-05T01:05:14Z",
+ "updated": "2026-12-27T17:36:52Z",
  "items": [
   {
    "id": "1ec08f6ef05d",
@@ -36,20 +36,22 @@
      "asn": 63949
     }
    ],
-   "reports": 3,
+   "reports": 2,
    "users": [
     "0e18a9c5d6e6",
-    "rfcb9f23bb9f7",
     "r2fee48da6686"
    ],
-   "fails": 0,
-   "fail_users": [],
+   "fails": 1,
+   "fail_users": [
+    "rfcb9f23bb9f7"
+   ],
    "issues": [
     6
    ],
    "first": "2026-10-11",
    "last": "2026-12-05",
-   "nfqws2": "1.5.2"
+   "nfqws2": "1.5.2",
+   "last_fail": "2026-12-27"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-27T13:56:27Z",
+ "updated": "2026-12-27T17:36:52Z",
  "total": 37,
  "providers": [
   {
@@ -81,18 +81,18 @@
    "updated": "2026-12-25T01:05:24Z"
   },
   {
-   "asn": 13335,
-   "provider": "CLOUDFLARENET - Cloudflare, Inc.",
-   "count": 1,
-   "reports": 3,
-   "updated": "2026-12-05T01:05:14Z"
-  },
-  {
    "asn": 51570,
    "provider": "SPB-AS JSC",
    "count": 1,
    "reports": 3,
    "updated": "2026-11-17T01:05:16Z"
+  },
+  {
+   "asn": 13335,
+   "provider": "CLOUDFLARENET - Cloudflare, Inc.",
+   "count": 1,
+   "reports": 2,
+   "updated": "2026-12-27T17:36:52Z"
   },
   {
    "asn": 35807,

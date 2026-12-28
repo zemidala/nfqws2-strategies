@@ -1,1 +1,0 @@
-{"t":"2026-12-28T21:05:01Z","who":"r2d0cee62e357","ip":"fa752777d1ee","name":"","items":[{"kind":"works","asn":60840,"provider":"TELECOMSERVICEVRN OJSC Telecom-Service","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":15169,"host":"googlevideo.com","nfqws2":"1.6.5","ui":"1.53.0"}]}

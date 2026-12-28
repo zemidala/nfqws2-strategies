@@ -1,7 +1,7 @@
 {
  "asn": 16345,
  "provider": "BEE-AS PJSC",
- "updated": "2026-12-22T01:08:45Z",
+ "updated": "2026-12-28T01:05:19Z",
  "items": [
   {
    "id": "518e73d86e9a",
@@ -13,6 +13,10 @@
     "--lua-desync=fakedsplit:pos=1:tcp_md5"
    ],
    "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    },
     {
      "host": "rutracker.org",
      "asn": 13335
@@ -26,13 +30,14 @@
      "asn": 13335
     }
    ],
-   "reports": 5,
+   "reports": 6,
    "users": [
     "06ab7a006608",
     "rca50e07ee0d4",
     "r5ba8c1868ca1",
     "re25b07b79e6d",
-    "r310ae0fb1245"
+    "r310ae0fb1245",
+    "r5e2243a80fdb"
    ],
    "fails": 0,
    "fail_users": [],
@@ -40,8 +45,8 @@
     52
    ],
    "first": "2026-11-03",
-   "last": "2026-12-22",
-   "nfqws2": "1.6.2",
+   "last": "2026-12-28",
+   "nfqws2": "1.6.5",
    "by": "06ab7a006608"
   },
   {
@@ -118,6 +123,10 @@
    ],
    "targets": [
     {
+     "host": "youtube.com",
+     "asn": 15169
+    },
+    {
      "host": "discord.com",
      "asn": 13335
     },
@@ -134,12 +143,13 @@
      "asn": 13335
     }
    ],
-   "reports": 4,
+   "reports": 5,
    "users": [
     "06ab7a006608",
     "rca50e07ee0d4",
     "r5ba8c1868ca1",
-    "re25b07b79e6d"
+    "re25b07b79e6d",
+    "r5e2243a80fdb"
    ],
    "fails": 0,
    "fail_users": [],
@@ -147,8 +157,8 @@
     51
    ],
    "first": "2026-11-03",
-   "last": "2026-11-28",
-   "nfqws2": "1.3.4",
+   "last": "2026-12-28",
+   "nfqws2": "1.6.5",
    "by": "06ab7a006608"
   }
  ]

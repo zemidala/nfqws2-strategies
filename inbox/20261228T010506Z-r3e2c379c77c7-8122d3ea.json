@@ -1,1 +1,0 @@
-{"t":"2026-12-28T01:05:06Z","who":"r3e2c379c77c7","ip":"26475d903647","name":"","items":[{"kind":"works","asn":8402,"provider":"CORBINA-AS PJSC ","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ya.ru"],"net":15169,"host":"youtube.com","nfqws2":"1.6.5","ui":"1.51.0"}]}

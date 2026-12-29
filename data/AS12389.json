@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-29T01:05:30Z",
+ "updated": "2026-12-29T01:16:31Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -12,6 +12,10 @@
     "--lua-desync=hostfakesplit:host=www.google.com:tcp_ts=-600000:tcp_ts_up"
    ],
    "targets": [
+    {
+     "host": "rr1---sn-po4vapo3g0-jnte.googlevideo.com",
+     "asn": 34892
+    },
     {
      "host": "rr7---sn-gvnuxaxjvh-bvwz.googlevideo.com",
      "asn": 12389
@@ -115,9 +119,6 @@
     },
     {
      "host": "rr4---sn-q4flrnl7.googlevideo.com",
-     "asn": 15169
-    },
-    {
      "asn": 15169
     }
    ],

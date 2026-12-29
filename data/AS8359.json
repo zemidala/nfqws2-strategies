@@ -1,7 +1,7 @@
 {
  "asn": 8359,
  "provider": "MTS MTS PJSC",
- "updated": "2026-12-26T01:05:16Z",
+ "updated": "2026-12-29T01:05:30Z",
  "items": [
   {
    "id": "cf88516fcd18",
@@ -85,8 +85,8 @@
     55
    ],
    "first": "2026-11-12",
-   "last": "2026-12-26",
-   "nfqws2": "1.6.2",
+   "last": "2026-12-29",
+   "nfqws2": "1.6.5",
    "by": "a889e76d30ce"
   },
   {
@@ -149,8 +149,8 @@
     58
    ],
    "first": "2026-11-12",
-   "last": "2026-12-26",
-   "nfqws2": "1.6.2",
+   "last": "2026-12-29",
+   "nfqws2": "1.6.5",
    "by": "a889e76d30ce"
   },
   {
@@ -166,6 +166,10 @@
     "--lua-desync=fake:blob=fake_default_quic:repeats=6"
    ],
    "targets": [
+    {
+     "host": "x.com",
+     "asn": 13335
+    },
     {
      "asn": 15169
     },
@@ -200,8 +204,8 @@
     57
    ],
    "first": "2026-11-12",
-   "last": "2026-12-26",
-   "nfqws2": "1.6.2",
+   "last": "2026-12-29",
+   "nfqws2": "1.6.5",
    "by": "a889e76d30ce"
   },
   {
@@ -214,6 +218,10 @@
     "--lua-desync=multisplit:pos=1,midsld:seqovl=1:seqovl_pattern=tls_clienthello:tcp_ts_up"
    ],
    "targets": [
+    {
+     "host": "x.com",
+     "asn": 13335
+    },
     {
      "host": "www.instagram.com",
      "asn": 32934
@@ -259,8 +267,8 @@
     60
    ],
    "first": "2026-11-13",
-   "last": "2026-12-26",
-   "nfqws2": "1.6.2",
+   "last": "2026-12-29",
+   "nfqws2": "1.6.5",
    "by": "a889e76d30ce"
   },
   {

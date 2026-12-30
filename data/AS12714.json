@@ -1,7 +1,7 @@
 {
  "asn": 12714,
  "provider": "MEGAFON-AS PJSC MegaFon",
- "updated": "2026-12-26T01:05:16Z",
+ "updated": "2026-12-30T01:05:17Z",
  "items": [
   {
    "id": "0de546b5314e",
@@ -13,11 +13,10 @@
    ],
    "targets": [
     {
-     "asn": 14907
+     "host": "rutracker.org"
     },
     {
-     "host": "rutracker.org",
-     "asn": 13335
+     "asn": 14907
     },
     {
      "host": "youtube.com"
@@ -45,7 +44,7 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-28",
-   "last": "2026-12-26",
+   "last": "2026-12-30",
    "nfqws2": "1.6.5",
    "by": "r4322f09f8ea1"
   }

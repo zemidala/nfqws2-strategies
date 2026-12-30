@@ -1,7 +1,7 @@
 {
  "asn": 57128,
  "provider": "",
- "updated": "2026-12-27T10:26:08Z",
+ "updated": "2026-12-30T10:40:11Z",
  "items": [
   {
    "id": "d0d2decc6db7",
@@ -25,6 +25,35 @@
    "issues": [],
    "first": "2026-12-27",
    "last": "2026-12-27",
+   "nfqws2": "1.6.5",
+   "by": "rb330c0b48344",
+   "author": "MD"
+  },
+  {
+   "id": "81bd320c6b4d",
+   "asn": 57128,
+   "provider": "KGS-NET JSC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=stun2:repeats=8:tcp_ts=-600000:tcp_ts_up:tcp_seq=10000",
+    "--lua-desync=fake:blob=tls_clienthello2:repeats=8:tcp_ts=-600000:tcp_ts_up:tcp_seq=10000",
+    "--lua-desync=multisplit:pos=1:seqovl=664:seqovl_pattern=tls_clienthello2"
+   ],
+   "targets": [
+    {
+     "host": "rutracker.org",
+     "asn": 13335
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "rb330c0b48344"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-30",
+   "last": "2026-12-30",
    "nfqws2": "1.6.5",
    "by": "rb330c0b48344",
    "author": "MD"

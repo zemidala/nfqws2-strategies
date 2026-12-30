@@ -1,0 +1,34 @@
+{
+ "asn": 42518,
+ "provider": "",
+ "updated": "2026-12-30T14:07:36Z",
+ "items": [
+  {
+   "id": "d5d0b0dd4409",
+   "asn": 42518,
+   "provider": "UNETCOM-AS Unet Communication LLC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=tls_clienthello:tls_mod=rnd,dupsid,sni=www.google.com:ip_autottl=-2,3-20",
+    "--lua-desync=multisplit:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r84efc45a573d"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2026-12-30",
+   "last": "2026-12-30",
+   "nfqws2": "1.6.5",
+   "by": "r84efc45a573d"
+  }
+ ]
+}

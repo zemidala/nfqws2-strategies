@@ -1328,3 +1328,13 @@
 {"asn": 42518, "id": "d5d0b0dd4409", "ip": "d32d06dab25e", "kind": "share", "result": "pending", "t": "2026-12-30T14:07:20Z", "who": "r84efc45a573d"}
 {"asn": 196705, "id": "fa32d2ee6af6", "ip": "e95cbc7b2c05", "kind": "share", "result": "pending", "t": "2026-12-30T19:28:15Z", "who": "r39cf14d59628"}
 {"asn": 31363, "id": "a41c3dd92b1b", "ip": "6ded9aec7436", "kind": "share", "result": "pending", "t": "2026-12-30T19:36:16Z", "who": "ra197e66b6c08"}
+{"asn": 12389, "id": "49d741e9692c", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "7f89114d1bd0", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "33caed1df205", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "7f89114d1bd0", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "49d741e9692c", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "629237a97c07", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "33caed1df205", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "49d741e9692c", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "7f89114d1bd0", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}
+{"asn": 12389, "id": "629237a97c07", "ip": "47760492b5be", "kind": "works", "result": "same", "t": "2026-12-30T21:06:14Z", "who": "r6d0bc409474a"}

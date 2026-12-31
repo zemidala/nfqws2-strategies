@@ -1364,3 +1364,4 @@
 {"asn": 12389, "id": "9d7d2b386651", "ip": "76ef9342f302", "kind": "share", "result": "waiting", "t": "2026-12-30T23:06:27Z", "who": "rfcd31f6d6d89"}
 {"asn": 12389, "id": "61af19dabded", "ip": "76ef9342f302", "kind": "share", "result": "pending", "t": "2026-12-30T23:06:27Z", "who": "rfcd31f6d6d89"}
 {"asn": 12389, "id": "61af19dabded", "ip": "76ef9342f302", "kind": "share", "result": "waiting", "t": "2026-12-30T23:06:27Z", "who": "rfcd31f6d6d89"}
+{"asn": 12389, "id": "49d741e9692c", "ip": "c13f373ae8f4", "kind": "works", "result": "confirmed", "t": "2026-12-31T00:05:03Z", "who": "r968f87947e3a"}

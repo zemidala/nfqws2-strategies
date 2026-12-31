@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-31T01:05:15Z",
+ "updated": "2026-12-31T01:05:48Z",
  "total": 37,
  "providers": [
   {
@@ -8,7 +8,7 @@
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
    "reports": 123,
-   "updated": "2026-12-31T01:05:15Z"
+   "updated": "2026-12-31T01:05:48Z"
   },
   {
    "asn": 8359,
@@ -22,7 +22,7 @@
    "provider": "CORBINA-AS PJSC",
    "count": 2,
    "reports": 29,
-   "updated": "2026-12-30T01:05:35Z"
+   "updated": "2026-12-31T01:05:48Z"
   },
   {
    "asn": 35539,

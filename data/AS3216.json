@@ -1,7 +1,7 @@
 {
  "asn": 3216,
  "provider": "SOVAM-AS PJSC",
- "updated": "2026-12-30T01:05:17Z",
+ "updated": "2026-12-31T01:05:15Z",
  "items": [
   {
    "id": "b8f82807b212",
@@ -40,7 +40,7 @@
    "fail_users": [],
    "issues": [],
    "first": "2026-11-14",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "nfqws2": "1.6.5",
    "by": "r1ea96ccf6f07"
   }

@@ -1,7 +1,7 @@
 {
  "asn": 12389,
  "provider": "ROSTELECOM-AS PJSC Rostelecom",
- "updated": "2026-12-31T00:05:18Z",
+ "updated": "2026-12-31T01:05:15Z",
  "items": [
   {
    "id": "7f89114d1bd0",
@@ -186,7 +186,7 @@
     2
    ],
    "first": "2026-10-07",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "nfqws2": "1.6.5",
    "last_fail": "2026-11-26"
   },
@@ -306,7 +306,7 @@
      "asn": 15169
     }
    ],
-   "reports": 32,
+   "reports": 33,
    "users": [
     "r0c18b64605cc",
     "r0e3be5f78aed",
@@ -339,7 +339,8 @@
     "r5888510b95d3",
     "r4fc0121918f6",
     "r6645e3ca15e5",
-    "r3756967c9de8"
+    "r3756967c9de8",
+    "r205076d98f4c"
    ],
    "fails": 0,
    "fail_users": [],

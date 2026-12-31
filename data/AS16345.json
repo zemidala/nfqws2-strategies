@@ -1,7 +1,7 @@
 {
  "asn": 16345,
  "provider": "BEE-AS PJSC",
- "updated": "2026-12-28T01:05:19Z",
+ "updated": "2026-12-31T01:05:15Z",
  "items": [
   {
    "id": "518e73d86e9a",
@@ -30,14 +30,15 @@
      "asn": 13335
     }
    ],
-   "reports": 6,
+   "reports": 7,
    "users": [
     "06ab7a006608",
     "rca50e07ee0d4",
     "r5ba8c1868ca1",
     "re25b07b79e6d",
     "r310ae0fb1245",
-    "r5e2243a80fdb"
+    "r5e2243a80fdb",
+    "r0773f3213737"
    ],
    "fails": 0,
    "fail_users": [],
@@ -45,7 +46,7 @@
     52
    ],
    "first": "2026-11-03",
-   "last": "2026-12-28",
+   "last": "2026-12-31",
    "nfqws2": "1.6.5",
    "by": "06ab7a006608"
   },

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2027-01-01T00:05:44Z",
+ "updated": "2027-01-01T01:05:12Z",
  "total": 37,
  "providers": [
   {
@@ -8,7 +8,7 @@
    "provider": "ROSTELECOM-AS PJSC Rostelecom",
    "count": 4,
    "reports": 126,
-   "updated": "2027-01-01T00:05:44Z"
+   "updated": "2027-01-01T01:05:12Z"
   },
   {
    "asn": 8359,
@@ -22,14 +22,14 @@
    "provider": "CORBINA-AS PJSC",
    "count": 2,
    "reports": 29,
-   "updated": "2026-12-31T01:05:48Z"
+   "updated": "2027-01-01T01:05:12Z"
   },
   {
    "asn": 35539,
    "provider": "INFOLINK-T-AS Information and Communication Technologies LLC",
    "count": 3,
    "reports": 18,
-   "updated": "2026-12-31T01:05:15Z"
+   "updated": "2027-01-01T01:05:12Z"
   },
   {
    "asn": 16345,

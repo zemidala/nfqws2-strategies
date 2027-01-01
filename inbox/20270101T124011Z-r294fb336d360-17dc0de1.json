@@ -1,1 +1,0 @@
-{"t":"2027-01-01T12:40:11Z","who":"r294fb336d360","ip":"ad859d0c537a","name":"","items":[{"kind":"share","asn":31133,"provider":"MF-MGSM-AS PJSC MegaFon","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tcp_seq=-3000","--lua-desync=multisplit:pos=1,midsld"],"net":32934,"host":"www.instagram.com","nfqws2":"1.6.5","ui":"1.56.0"}]}

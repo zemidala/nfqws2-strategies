@@ -1,0 +1,1 @@
+{"t":"2027-01-02T13:46:58Z","who":"r96cb9554fbbd","ip":"99c3193c6420","name":"","items":[{"kind":"share","asn":48573,"provider":"VIDNOENET PHAETON PLUS d.o.o","proto":"tls","steps":["--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ad.adriver.ru"],"net":13335,"host":"rutracker.org","nfqws2":"1.5.2","ui":"1.56.1"}]}

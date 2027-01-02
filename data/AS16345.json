@@ -1,7 +1,7 @@
 {
  "asn": 16345,
  "provider": "BEE-AS PJSC",
- "updated": "2026-12-31T01:05:15Z",
+ "updated": "2027-01-02T01:05:12Z",
  "items": [
   {
    "id": "518e73d86e9a",
@@ -47,6 +47,56 @@
    ],
    "first": "2026-11-03",
    "last": "2026-12-31",
+   "nfqws2": "1.6.5",
+   "by": "06ab7a006608"
+  },
+  {
+   "id": "fdab50307a27",
+   "asn": 16345,
+   "provider": "BEE-AS PJSC",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=fake:blob=tls_clienthello:tcp_seq=-10000",
+    "--lua-desync=multidisorder:pos=1,midsld"
+   ],
+   "targets": [
+    {
+     "host": "youtube.com",
+     "asn": 15169
+    },
+    {
+     "host": "discord.com",
+     "asn": 13335
+    },
+    {
+     "host": "nnmclub.to",
+     "asn": 13335
+    },
+    {
+     "host": "x.com",
+     "asn": 13335
+    },
+    {
+     "host": "rutracker.org",
+     "asn": 13335
+    }
+   ],
+   "reports": 6,
+   "users": [
+    "06ab7a006608",
+    "rca50e07ee0d4",
+    "r5ba8c1868ca1",
+    "re25b07b79e6d",
+    "r5e2243a80fdb",
+    "r0773f3213737"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [
+    51
+   ],
+   "first": "2026-11-03",
+   "last": "2027-01-02",
    "nfqws2": "1.6.5",
    "by": "06ab7a006608"
   },
@@ -111,55 +161,6 @@
    "first": "2026-11-03",
    "last": "2026-12-22",
    "nfqws2": "1.6.2",
-   "by": "06ab7a006608"
-  },
-  {
-   "id": "fdab50307a27",
-   "asn": 16345,
-   "provider": "BEE-AS PJSC",
-   "proto": "tls",
-   "steps": [
-    "--lua-desync=fake:blob=tls_clienthello:tcp_seq=-10000",
-    "--lua-desync=multidisorder:pos=1,midsld"
-   ],
-   "targets": [
-    {
-     "host": "youtube.com",
-     "asn": 15169
-    },
-    {
-     "host": "discord.com",
-     "asn": 13335
-    },
-    {
-     "host": "nnmclub.to",
-     "asn": 13335
-    },
-    {
-     "host": "x.com",
-     "asn": 13335
-    },
-    {
-     "host": "rutracker.org",
-     "asn": 13335
-    }
-   ],
-   "reports": 5,
-   "users": [
-    "06ab7a006608",
-    "rca50e07ee0d4",
-    "r5ba8c1868ca1",
-    "re25b07b79e6d",
-    "r5e2243a80fdb"
-   ],
-   "fails": 0,
-   "fail_users": [],
-   "issues": [
-    51
-   ],
-   "first": "2026-11-03",
-   "last": "2026-12-28",
-   "nfqws2": "1.6.5",
    "by": "06ab7a006608"
   }
  ]

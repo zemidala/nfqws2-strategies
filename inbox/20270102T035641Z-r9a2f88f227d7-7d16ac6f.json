@@ -1,1 +1,0 @@
-{"t":"2027-01-02T03:56:41Z","who":"r9a2f88f227d7","ip":"9bf7a2653545","name":"","items":[{"kind":"share","asn":31257,"provider":"ORIONNET-KRK Orion Telecom LLC","proto":"tls","steps":["--lua-desync=multisplit:pos=1,midsld:seqovl=568:seqovl_pattern=0x000100002112a442766f6963652d636865636b21"],"net":15169,"host":"i.ytimg.com","nfqws2":"1.5.4","ui":"1.56.1"}]}

@@ -1,0 +1,1 @@
+{"t":"2027-01-02T07:07:06Z","who":"r748cc558bd4e","ip":"213758576ca3","name":"","items":[{"kind":"share","asn":12958,"provider":"MCC T2 Mobile LLC","proto":"tls","steps":["--lua-desync=fake:blob=fake_default_tls:tcp_md5:tls_mod=rnd,dupsid,padencap"],"net":32934,"host":"facebook.com","nfqws2":"1.6.5","ui":"1.56.1"}]}

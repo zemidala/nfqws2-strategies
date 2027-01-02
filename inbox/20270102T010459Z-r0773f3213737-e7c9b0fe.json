@@ -1,0 +1,1 @@
+{"t":"2027-01-02T01:04:59Z","who":"r0773f3213737","ip":"7f56d66e0c9f","name":"","items":[{"kind":"works","asn":16345,"provider":"BEE-AS PJSC ","proto":"tls","steps":["--lua-desync=fake:blob=tls_clienthello:tcp_seq=-10000","--lua-desync=multidisorder:pos=1,midsld"],"net":13335,"host":"rutracker.org","nfqws2":"1.6.5","ui":"1.55.0"}]}

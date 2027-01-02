@@ -1,0 +1,35 @@
+{
+ "asn": 25159,
+ "provider": "SONICDUO-AS PJSC MegaFon",
+ "updated": "2027-01-02T10:29:14Z",
+ "items": [
+  {
+   "id": "1bac42cf4061",
+   "asn": 25159,
+   "provider": "SONICDUO-AS PJSC MegaFon",
+   "proto": "http",
+   "steps": [
+    "--lua-desync=http_hostcase"
+   ],
+   "targets": [
+    {
+     "host": "rutracker.org",
+     "asn": 13335
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "08d4b2c08295"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [
+    64
+   ],
+   "first": "2027-01-02",
+   "last": "2027-01-02",
+   "nfqws2": "1.6.5",
+   "by": "08d4b2c08295"
+  }
+ ]
+}

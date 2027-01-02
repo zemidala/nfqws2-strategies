@@ -1,8 +1,8 @@
 # Strategies by provider / Стратегии по провайдерам
 
-Strategies: 37 · providers: 21 · updated 2027-01-02 07:07 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
+Strategies: 38 · providers: 22 · updated 2027-01-02 10:29 UTC. Find your provider (AS number) and open its page. Generated after every submission — do not edit by hand.
 
-Стратегий: 37, провайдеров: 21, обновлено 2027-01-02 07:07 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
+Стратегий: 38, провайдеров: 22, обновлено 2027-01-02 10:29 UTC. Найдите своего провайдера (номер AS) и откройте его страницу — эти стратегии nfqws2-ui проверяет при подборе первыми. Номер AS вашего провайдера показан в nfqws2-ui: «Проверка сайта → Стратегии сообщества». Файл собирается сам после каждой заявки.
 
 | AS | Provider / Провайдер | Strategies / Стратегий | Confirmed / Подтверждений | Updated / Обновлено |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Strategies: 37 · providers: 21 · updated 2027-01-02 07:07 UTC. Find your provi
 | [AS13335](providers/AS13335.md) | CLOUDFLARENET - Cloudflare, Inc. | 1 | 2 | 2026-12-27 |
 | [AS58096](providers/AS58096.md) | Elit-TV-AS Viter Evgeniy Vasilevich | 1 | 2 | 2026-12-28 |
 | [AS60095](providers/AS60095.md) | NN-AS JSC | 1 | 2 | 2026-11-12 |
+| [AS25159](providers/AS25159.md) | SONICDUO-AS PJSC MegaFon | 1 | 1 | 2027-01-02 |
 | [AS31370](providers/AS31370.md) | MOSLINE-AS OOO | 1 | 1 | 2026-10-29 |
 | [AS39927](providers/AS39927.md) | Elight-AS E-Light-Telecom Ltd. | 1 | 1 | 2026-10-23 |
 | [AS42893](providers/AS42893.md) | NWLINK-AS Home Internet Ltd | 1 | 1 | 2026-12-14 |

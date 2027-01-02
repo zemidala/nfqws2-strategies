@@ -1,7 +1,7 @@
 {
  "version": 2,
- "updated": "2027-01-02T07:07:19Z",
- "total": 37,
+ "updated": "2027-01-02T10:29:14Z",
+ "total": 38,
  "providers": [
   {
    "asn": 12389,
@@ -114,6 +114,13 @@
    "count": 1,
    "reports": 2,
    "updated": "2026-11-12T23:05:16Z"
+  },
+  {
+   "asn": 25159,
+   "provider": "SONICDUO-AS PJSC MegaFon",
+   "count": 1,
+   "reports": 1,
+   "updated": "2027-01-02T10:29:14Z"
   },
   {
    "asn": 31370,

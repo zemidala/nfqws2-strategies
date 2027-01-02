@@ -1,0 +1,33 @@
+{
+ "asn": 48573,
+ "provider": "",
+ "updated": "2027-01-02T13:47:09Z",
+ "items": [
+  {
+   "id": "28e6ff0a652b",
+   "asn": 48573,
+   "provider": "VIDNOENET PHAETON PLUS d.o.o",
+   "proto": "tls",
+   "steps": [
+    "--lua-desync=hostfakesplit:repeats=4:tcp_ts=-600000:tcp_md5:host=ad.adriver.ru"
+   ],
+   "targets": [
+    {
+     "host": "rutracker.org",
+     "asn": 13335
+    }
+   ],
+   "reports": 1,
+   "users": [
+    "r96cb9554fbbd"
+   ],
+   "fails": 0,
+   "fail_users": [],
+   "issues": [],
+   "first": "2027-01-02",
+   "last": "2027-01-02",
+   "nfqws2": "1.5.2",
+   "by": "r96cb9554fbbd"
+  }
+ ]
+}
